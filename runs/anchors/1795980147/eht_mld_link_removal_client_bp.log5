@@ -1,0 +1,1920 @@
+1795980148.211059: wpa_supplicant v2.13-devel
+1795980148.211059: Global control interface '/tmp/wpas-wlan5'
+1795980148.211060: Using UNIX control socket '/tmp/wpas-wlan5'
+1795980148.211064: ctrl_interface_group=0 (from group name 'adm')
+1795980148.211064: Successfully initialized wpa_supplicant
+1795980148.213747: RX global ctrl_iface - hexdump_ascii(len=10):
+     49 4e 54 45 52 46 41 43 45 53                     INTERFACES      
+1795980148.213747: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=0
+1795980148.213868: RX global ctrl_iface - hexdump_ascii(len=46):
+     4e 4f 54 45 20 54 45 53 54 2d 53 54 41 52 54 20   NOTE TEST-START 
+     65 68 74 5f 6d 6c 64 5f 6c 69 6e 6b 5f 72 65 6d   eht_mld_link_rem
+     6f 76 61 6c 5f 63 6c 69 65 6e 74 5f 62 70         oval_client_bp  
+1795980148.213869: NOTE: TEST-START eht_mld_link_removal_client_bp
+1795980148.213869: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=3
+1795980148.214190: CTRL_IFACE monitor attached /tmp/wpa_ctrl_459-21\x00
+1795980148.214190: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=3
+1795980148.214273: RX global ctrl_iface - hexdump_ascii(len=66):
+     49 4e 54 45 52 46 41 43 45 5f 41 44 44 20 77 6c   INTERFACE_ADD wl
+     61 6e 38 09 09 6e 6c 38 30 32 31 31 09 44 49 52   an8__nl80211_DIR
+     3d 2f 76 61 72 2f 72 75 6e 2f 77 70 61 5f 73 75   =/var/run/wpa_su
+     70 70 6c 69 63 61 6e 74 20 47 52 4f 55 50 3d 61   pplicant GROUP=a
+     64 6d                                             dm              
+1795980148.214273: CTRL_IFACE GLOBAL INTERFACE_ADD 'wlan8		nl80211	DIR=/var/run/wpa_supplicant GROUP=adm'
+1795980148.214273: Initializing interface 'wlan8' conf 'N/A' driver 'nl80211' ctrl_interface 'DIR=/var/run/wpa_supplicant GROUP=adm' bridge 'N/A'
+1795980148.214273: nl80211: Kernel version: Linux 7.3.0-rc4 (#1 Wed Oct 28 00:30:43 UTC 2026; x86_64)
+1795980148.214274: nl80211: Maximum supported attribute ID: 370
+1795980148.214274: nl80211: Initialize interface wlan8 (driver: mac80211_hwsim)
+1795980148.214274: nl80211: wlan8 wdev_id=0x800000001
+1795980148.214274: nl80211: TDLS supported
+1795980148.214275: nl80211: TDLS external setup
+1795980148.214275: nl80211: Supported cipher 00-0f-ac:1
+1795980148.214275: nl80211: Supported cipher 00-0f-ac:5
+1795980148.214275: nl80211: Supported cipher 00-0f-ac:2
+1795980148.214276: nl80211: Supported cipher 00-0f-ac:4
+1795980148.214276: nl80211: Supported cipher 00-0f-ac:10
+1795980148.214276: nl80211: Supported cipher 00-0f-ac:8
+1795980148.214276: nl80211: Supported cipher 00-0f-ac:9
+1795980148.214277: nl80211: Supported cipher 00-0f-ac:6
+1795980148.214277: nl80211: Supported cipher 00-0f-ac:13
+1795980148.214277: nl80211: Supported cipher 00-0f-ac:11
+1795980148.214277: nl80211: Supported cipher 00-0f-ac:12
+1795980148.214278: nl80211: Using driver-based off-channel TX
+1795980148.214278: nl80211: Driver-advertised extended capabilities (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1795980148.214278: nl80211: Driver-advertised extended capabilities mask (default) - hexdump(len=8): 04 00 40 00 00 00 00 40
+1795980148.214278: nl80211: Supported vendor command: vendor_id=0x1374 subcmd=1
+1795980148.214279: nl80211: Supported vendor event: vendor_id=0x1374 subcmd=1
+1795980148.214279: nl80211: Driver-advertised extended capabilities for interface type AP
+1795980148.214279: nl80211: Extended capabilities - hexdump(len=10): 04 00 40 00 00 00 00 c0 01 40
+1795980148.214279: nl80211: Extended capabilities mask - hexdump(len=10): 04 00 40 00 00 00 00 c0 01 40
+1795980148.214280: nl80211: EML Capability: 0x81 MLD Capability: 0x2e
+1795980148.214280: nl80211: Driver-advertised extended capabilities for interface type STATION
+1795980148.214280: nl80211: Extended capabilities - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214280: nl80211: Extended capabilities mask - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214281: nl80211: EML Capability: 0x0 MLD Capability: 0x0
+1795980148.214281: nl80211: Driver-advertised extended capabilities for interface type P2P_CLIENT
+1795980148.214281: nl80211: Extended capabilities - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214282: nl80211: Extended capabilities mask - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214282: nl80211: EML Capability: 0x0 MLD Capability: 0x0
+1795980148.214282: nl80211: Driver-advertised extended capabilities for interface type P2P_GO
+1795980148.214282: nl80211: Extended capabilities - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214283: nl80211: Extended capabilities mask - hexdump(len=9): 04 00 40 00 00 00 00 c0 01
+1795980148.214283: nl80211: EML Capability: 0x0 MLD Capability: 0x0
+1795980148.214283: nl80211: NAN supported bands 0x0
+1795980148.214283: mbssid: max interfaces 8, max profile periodicity 3
+1795980148.214284: nl80211: Parsing NAN capabilities
+1795980148.214284: nl80211: Use separate P2P group interface (driver advertised support)
+1795980148.214284: nl80211: key_mgmt=0x737ff2f enc=0xfef auth=0x7 flags=0xe5000d31db5bfbe0 flags2=0xe0f00c103 rrm_flags=0x10 probe_resp_offloads=0x0 max_stations=0 max_remain_on_chan=1000 max_scan_ssids=255
+1795980148.214284: nl80211: interface wlan8 in phy phy8
+1795980148.214285: nl80211: Set mode ifindex 13 iftype 2 (STATION)
+1795980148.214285: nl80211: Subscribe to mgmt frames with non-AP handle 0x5500004ec430
+1795980148.214285: nl80211: Register frame type=0xb0 (WLAN_FC_STYPE_AUTH) nl_handle=0x5500004ec430 match=0700 multicast=0
+1795980148.214285: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0104 multicast=0
+1795980148.214286: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=040a multicast=0
+1795980148.214286: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=040b multicast=0
+1795980148.214286: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=040c multicast=0
+1795980148.214286: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=040d multicast=0
+1795980148.214287: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=090a multicast=0
+1795980148.214287: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=090b multicast=0
+1795980148.214287: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=090c multicast=0
+1795980148.214287: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=090d multicast=0
+1795980148.214288: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0409506f9a09 multicast=0
+1795980148.214288: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=7f506f9a09 multicast=0
+1795980148.214288: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0409506f9a13 multicast=1
+1795980148.214288: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0409506f9a1a multicast=0
+1795980148.214289: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0800 multicast=0
+1795980148.214289: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0801 multicast=0
+1795980148.214289: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=040e multicast=0
+1795980148.214289: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=12 multicast=0
+1795980148.214290: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=06 multicast=0
+1795980148.214290: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0a07 multicast=0
+1795980148.214290: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0a11 multicast=0
+1795980148.214290: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0a0b multicast=0
+1795980148.214291: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0a1a multicast=0
+1795980148.214291: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=1101 multicast=0
+1795980148.214291: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=1102 multicast=0
+1795980148.214291: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0505 multicast=0
+1795980148.214292: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=0500 multicast=0
+1795980148.214292: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=1301 multicast=0
+1795980148.214292: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=1305 multicast=0
+1795980148.214293: nl80211: Register frame type=0xd0 (WLAN_FC_STYPE_ACTION) nl_handle=0x5500004ec430 match=7e506f9a1a multicast=0
+1795980148.214415: rfkill: initial event: idx=8 type=1 op=0 soft=0 hard=0
+1795980148.214415: netlink: Operstate: ifindex=13 linkmode=1 (userspace-control), operstate=5 (IF_OPER_DORMANT)
+1795980148.214416: nl80211: QCA vendor test command response received
+1795980148.214416: nl80211: Received QCA vendor test command response - hexdump(len=8): 08 00 08 00 7d 00 00 00
+1795980148.214416: nl80211: QCA vendor test command returned 0 (Success)
+1795980148.214416: Add interface wlan8 to a new radio phy8
+1795980148.214417: PTKSA: Initializing
+1795980148.214417: nl80211: No channel number found for frequency 5900 MHz
+1795980148.214417: nl80211: No channel number found for frequency 5905 MHz
+1795980148.214417: nl80211: No channel number found for frequency 5910 MHz
+1795980148.214418: nl80211: No channel number found for frequency 5915 MHz
+1795980148.214418: nl80211: No channel number found for frequency 5920 MHz
+1795980148.214418: nl80211: No channel number found for frequency 5925 MHz
+1795980148.214418: nl80211: No channel number found for frequency 902 MHz
+1795980148.214419: nl80211: No channel number found for frequency 903 MHz
+1795980148.214419: nl80211: No channel number found for frequency 904 MHz
+1795980148.214419: nl80211: No channel number found for frequency 905 MHz
+1795980148.214419: nl80211: No channel number found for frequency 906 MHz
+1795980148.214420: nl80211: No channel number found for frequency 907 MHz
+1795980148.214420: nl80211: No channel number found for frequency 908 MHz
+1795980148.214420: nl80211: No channel number found for frequency 909 MHz
+1795980148.214421: nl80211: No channel number found for frequency 910 MHz
+1795980148.214421: nl80211: No channel number found for frequency 911 MHz
+1795980148.214421: nl80211: No channel number found for frequency 912 MHz
+1795980148.214421: nl80211: No channel number found for frequency 913 MHz
+1795980148.214422: nl80211: No channel number found for frequency 914 MHz
+1795980148.214422: nl80211: No channel number found for frequency 915 MHz
+1795980148.214422: nl80211: No channel number found for frequency 916 MHz
+1795980148.214422: nl80211: No channel number found for frequency 917 MHz
+1795980148.214423: nl80211: No channel number found for frequency 918 MHz
+1795980148.214423: nl80211: No channel number found for frequency 919 MHz
+1795980148.214423: nl80211: No channel number found for frequency 920 MHz
+1795980148.214423: nl80211: No channel number found for frequency 921 MHz
+1795980148.214424: nl80211: No channel number found for frequency 922 MHz
+1795980148.214424: nl80211: No channel number found for frequency 923 MHz
+1795980148.214424: nl80211: No channel number found for frequency 924 MHz
+1795980148.214424: nl80211: No channel number found for frequency 925 MHz
+1795980148.214425: nl80211: No channel number found for frequency 926 MHz
+1795980148.214425: nl80211: No channel number found for frequency 927 MHz
+1795980148.214425: nl80211: Regulatory information - country=00
+1795980148.214425: nl80211: 2402-2472 @ 40 MHz 20 mBm
+1795980148.214426: nl80211: 2457-2482 @ 20 MHz 20 mBm (no IR)
+1795980148.214426: nl80211: 2474-2494 @ 20 MHz 20 mBm (no OFDM) (no IR)
+1795980148.214426: nl80211: 5170-5250 @ 80 MHz 20 mBm (no IR)
+1795980148.214426: nl80211: 5250-5330 @ 80 MHz 20 mBm (DFS) (no IR)
+1795980148.214427: nl80211: 5490-5730 @ 160 MHz 20 mBm (DFS) (no IR)
+1795980148.214427: nl80211: 5735-5835 @ 80 MHz 20 mBm (no IR)
+1795980148.214427: nl80211: 57240-63720 @ 2160 MHz 0 mBm
+1795980148.214427: nl80211: Remove unsupported mode
+1795980148.214428: nl80211: Added 802.11b mode based on 802.11g information
+1795980148.214428: nl80211: Mode IEEE 802.11g: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1795980148.214428: nl80211: Mode IEEE 802.11a: 5180[NO_IR] 5200[NO_IR] 5220[NO_IR] 5240[NO_IR] 5260[NO_IR][RADAR] 5280[NO_IR][RADAR] 5300[NO_IR][RADAR] 5320[NO_IR][RADAR] 5500[NO_IR][RADAR] 5520[NO_IR][RADAR] 5540[NO_IR][RADAR] 5560[NO_IR][RADAR] 5580[NO_IR][RADAR] 5600[NO_IR][RADAR] 5620[NO_IR][RADAR] 5640[NO_IR][RADAR] 5660[NO_IR][RADAR] 5680[NO_IR][RADAR] 5700[NO_IR][RADAR] 5745[NO_IR] 5765[NO_IR] 5785[NO_IR] 5805[NO_IR] 5825[NO_IR] 5845[DISABLED] 5855[DISABLED] 5860[DISABLED] 5865[DISABLED] 5870[DISABLED] 5875[DISABLED] 5880[DISABLED] 5885[DISABLED] 5890[DISABLED] 5895[DISABLED] 5900[DISABLED] 5905[DISABLED] 5910[DISABLED] 5915[DISABLED] 5920[DISABLED] 5925[DISABLED]
+1795980148.214428: nl80211: Mode IEEE 802.11a: 5955[DISABLED] 5975[DISABLED] 5995[DISABLED] 6015[DISABLED] 6035[DISABLED] 6055[DISABLED] 6075[DISABLED] 6095[DISABLED] 6115[DISABLED] 6135[DISABLED] 6155[DISABLED] 6175[DISABLED] 6195[DISABLED] 6215[DISABLED] 6235[DISABLED] 6255[DISABLED] 6275[DISABLED] 6295[DISABLED] 6315[DISABLED] 6335[DISABLED] 6355[DISABLED] 6375[DISABLED] 6395[DISABLED] 6415[DISABLED] 6435[DISABLED] 6455[DISABLED] 6475[DISABLED] 6495[DISABLED] 6515[DISABLED] 6535[DISABLED] 6555[DISABLED] 6575[DISABLED] 6595[DISABLED] 6615[DISABLED] 6635[DISABLED] 6655[DISABLED] 6675[DISABLED] 6695[DISABLED] 6715[DISABLED] 6735[DISABLED] 6755[DISABLED] 6775[DISABLED] 6795[DISABLED] 6815[DISABLED] 6835[DISABLED] 6855[DISABLED] 6875[DISABLED] 6895[DISABLED] 6915[DISABLED] 6935[DISABLED] 6955[DISABLED] 6975[DISABLED] 6995[DISABLED] 7015[DISABLED] 7035[DISABLED] 7055[DISABLED] 7075[DISABLED] 7095[DISABLED] 7115[DISABLED]
+1795980148.214429: nl80211: Mode IEEE 802.11b: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467[NO_IR] 2472[NO_IR] 2484[NO_IR]
+1795980148.214429: Device country code set to '00' from hw feature data at init
+1795980148.214429: wlan8: Own MAC address: 02:00:00:00:08:00
+1795980148.214429: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=0 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214430: nl80211: DEL_KEY
+1795980148.214430:    broadcast key
+1795980148.214430: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=1 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214431: nl80211: DEL_KEY
+1795980148.214431:    broadcast key
+1795980148.214431: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=2 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214431: nl80211: DEL_KEY
+1795980148.214432:    broadcast key
+1795980148.214432: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=3 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214432: nl80211: DEL_KEY
+1795980148.214432:    broadcast key
+1795980148.214433: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=4 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214433: nl80211: DEL_KEY
+1795980148.214433:    broadcast key
+1795980148.214433: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=5 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980148.214434: nl80211: DEL_KEY
+1795980148.214434:    broadcast key
+1795980148.214434: wlan8: RSN: flushing PMKID list in the driver
+1795980148.214434: nl80211: Flush PMKIDs
+1795980148.214435: wlan8: State: DISCONNECTED -> INACTIVE
+1795980148.214435: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980148.214435: TDLS: TDLS operation supported by driver
+1795980148.214435: TDLS: Driver uses external link setup
+1795980148.214436: TDLS: Driver does not support TDLS channel switching
+1795980148.214472: wlan8: WPS: UUID based on MAC address: 75a9ac25-8084-5995-9e1a-dd9a7395af8f
+1795980148.214486: PKCS11 provider not present
+1795980148.214486: EAPOL: SUPP_PAE entering state DISCONNECTED
+1795980148.214486: EAPOL: Supplicant port status: Unauthorized
+1795980148.214487: nl80211: Skip set_supp_port(unauthorized) while not associated
+1795980148.214487: EAPOL: KEY_RX entering state NO_KEY_RECEIVE
+1795980148.214487: EAPOL: SUPP_BE entering state INITIALIZE
+1795980148.214487: EAP: EAP entering state DISABLED
+1795980148.214528: Using existing control interface directory.
+1795980148.214529: ctrl_interface_group=0 (from group name 'adm')
+1795980148.214529: P2P: Add operating class 81
+1795980148.214530: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.214531: P2P: Own listen channel: 81:1
+1795980148.214532: P2P: Random operating channel: 81:11
+1795980148.214534: P2P: initialized
+1795980148.214535: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.214535: P2P: cli_channels:
+1795980148.214535: PR: Driver does not support Proximity Ranging - PR disabled
+1795980148.214535: MBO: Update non-preferred channels, non_pref_chan=N/A
+1795980148.214536: NAN: NAN is not supported
+1795980148.214536: wlan8: Added interface wlan8
+1795980148.214536: wlan8: State: INACTIVE -> DISCONNECTED
+1795980148.214536: nl80211: Set wlan8 operstate 0->0 (DORMANT)
+1795980148.214537: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980148.214537: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.214537: wlan8: Shared frequencies (len=0): completed iteration
+1795980148.214538: P2P: Add operating class 81
+1795980148.214538: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.214538: P2P: Update channel list
+1795980148.214538: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.214539: P2P: cli_channels:
+1795980148.214539: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980148.214539: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980148.214540: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=3
+1795980148.214541: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=0 linkmode=0 ifi_family=0 ifi_flags=0x1043 ([UP][RUNNING])
+1795980148.214541: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=5 linkmode=0 ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980148.214541: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=5 linkmode=1 ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980148.214543: nl80211: Event message available
+1795980148.214544: nl80211: Drv Event 103 (NL80211_CMD_VENDOR) received for wlan8
+1795980148.214544: nl80211: Vendor event: wiphy=8 vendor_id=0x1374 subcmd=1
+1795980148.214544: nl80211: Vendor data - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1795980148.214544: nl80211: QCA test event - hexdump(len=8): 08 00 08 00 7c 00 00 00
+1795980148.214546: CTRL_IFACE monitor attached /tmp/wpa_ctrl_459-23\x00
+1795980148.214546: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.214550: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=1129
+1795980148.214553: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.214554: wlan8: Control interface command 'GET_CAPABILITY key_mgmt'
+1795980148.214554: CTRL_IFACE: GET_CAPABILITY 'key_mgmt'
+1795980148.214554: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=224
+1795980148.214600: nl80211: Event message available
+1795980148.214600: nl80211: Ignored event 6 (NL80211_CMD_SET_INTERFACE) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214739: RTM_NEWLINK: ifi_index=12 ifname=wlan7 operstate=0 linkmode=0 ifi_family=0 ifi_flags=0x1043 ([UP][RUNNING])
+1795980148.214740: nl80211: Event message available
+1795980148.214741: nl80211: Ignored event 103 (NL80211_CMD_VENDOR) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214770: RTM_NEWLINK: ifi_index=12 ifname=wlan7 operstate=6 linkmode=0 ifi_family=0 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1795980148.214770: RTM_NEWLINK: ifi_index=12 ifname=wlan7 operstate=6 linkmode=0 ifi_family=0 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1795980148.214772: nl80211: Event message available
+1795980148.214772: nl80211: Ignored event 15 (NL80211_CMD_START_AP) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214774: nl80211: Event message available
+1795980148.214774: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214902: nl80211: Event message available
+1795980148.214903: nl80211: Ignored event 15 (NL80211_CMD_START_AP) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214904: nl80211: Event message available
+1795980148.214904: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.214989: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.214989: wlan8: Control interface command 'ADD_NETWORK'
+1795980148.214989: CTRL_IFACE: ADD_NETWORK
+1795980148.214990: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=26
+1795980148.214990: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.214990: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=26
+1795980148.214990: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.214991: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=2
+1795980148.214994: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.214994: wlan8: Control interface command 'SET_NETWORK 0 ssid "mld_ap_owe_two_link"'
+1795980148.214995: CTRL_IFACE: SET_NETWORK id=0 name='ssid'
+1795980148.214995: CTRL_IFACE: value - hexdump_ascii(len=21):
+     22 6d 6c 64 5f 61 70 5f 6f 77 65 5f 74 77 6f 5f   "mld_ap_owe_two_
+     6c 69 6e 6b 22                                    link"           
+1795980148.214995: ssid - hexdump_ascii(len=19):
+     6d 6c 64 5f 61 70 5f 6f 77 65 5f 74 77 6f 5f 6c   mld_ap_owe_two_l
+     69 6e 6b                                          ink             
+1795980148.214995: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=3
+1795980148.214999: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.214999: wlan8: Control interface command 'SET_NETWORK 0 key_mgmt OWE'
+1795980148.215000: CTRL_IFACE: SET_NETWORK id=0 name='key_mgmt'
+1795980148.215000: CTRL_IFACE: value - hexdump_ascii(len=3):
+     4f 57 45                                          OWE             
+1795980148.215000: key_mgmt: 0x400000
+1795980148.215000: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=3
+1795980148.215004: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.215004: wlan8: Control interface command 'SET_NETWORK 0 ieee80211w 2'
+1795980148.215004: CTRL_IFACE: SET_NETWORK id=0 name='ieee80211w'
+1795980148.215005: CTRL_IFACE: value - hexdump_ascii(len=1):
+     32                                                2               
+1795980148.215005: ieee80211w=2 (0x2)
+1795980148.215005: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=3
+1795980148.215009: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.215009: wlan8: Control interface command 'SET_NETWORK 0 scan_freq 2412 2437'
+1795980148.215009: CTRL_IFACE: SET_NETWORK id=0 name='scan_freq'
+1795980148.215010: CTRL_IFACE: value - hexdump_ascii(len=9):
+     32 34 31 32 20 32 34 33 37                        2412 2437       
+1795980148.215010: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=3
+1795980148.215013: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.215014: wlan8: Control interface command 'SET_NETWORK 0 beacon_prot 1'
+1795980148.215014: CTRL_IFACE: SET_NETWORK id=0 name='beacon_prot'
+1795980148.215014: CTRL_IFACE: value - hexdump_ascii(len=1):
+     31                                                1               
+1795980148.215014: beacon_prot=1 (0x1)
+1795980148.215015: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=3
+1795980148.215021: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.215022: wlan8: Control interface command 'SELECT_NETWORK 0'
+1795980148.215022: CTRL_IFACE: SELECT_NETWORK id=0
+1795980148.215022: Request a new scan for OWE transition SSID
+1795980148.215022: wlan8: Setting scan request: 0.000000 sec
+1795980148.215023: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.215024: wlan8: State: DISCONNECTED -> SCANNING
+1795980148.215024: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.215024: wlan8: Shared frequencies (len=0): completed iteration
+1795980148.215024: P2P: Add operating class 81
+1795980148.215025: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.215025: P2P: Update channel list
+1795980148.215025: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.215025: P2P: cli_channels:
+1795980148.215026: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980148.215026: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980148.215026: OWE: Look for transition mode AP. ssid=mld_ap_owe_two_link
+1795980148.215027: wlan8: Starting AP scan for wildcard SSID
+1795980148.215027: WPS: Building WPS IE for Probe Request
+1795980148.215027: WPS:  * Version (hardcoded 0x10)
+1795980148.215027: WPS:  * Request Type
+1795980148.215028: WPS:  * Config Methods (3148)
+1795980148.215028: WPS:  * UUID-E
+1795980148.215028: WPS:  * Primary Device Type
+1795980148.215029: WPS:  * RF Bands (3)
+1795980148.215029: WPS:  * Association State
+1795980148.215029: WPS:  * Configuration Error (0)
+1795980148.215029: WPS:  * Device Password ID (0)
+1795980148.215030: WPS:  * Manufacturer
+1795980148.215030: WPS:  * Model Name
+1795980148.215030: WPS:  * Model Number
+1795980148.215030: WPS:  * Device Name
+1795980148.215031: WPS:  * Version2 (0x20)
+1795980148.215031: P2P: * P2P IE header
+1795980148.215031: P2P: * Capability dev=25 group=00
+1795980148.215031: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1795980148.215032: wlan8: Add radio work 'scan'@0x55000055f8e0
+1795980148.215032: wlan8: First radio work item in the queue - schedule start immediately
+1795980148.215034: wlan8: Starting radio work 'scan'@0x55000055f8e0 after 0.000002 second wait
+1795980148.215034: wlan8: nl80211: scan request
+1795980148.215035: nl80211: Scan SSID 
+1795980148.215035: nl80211: Scan co-located APs on 6 GHz
+1795980148.215035: nl80211: Scan extra IEs - hexdump(len=150): 7f 0b 04 00 4a 02 01 40 40 c0 01 01 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 48 10 47 00 10 75 a9 ac 25 80 84 59 95 9e 1a dd 9a 73 95 af 8f 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 72 00 dd 07 50 6f 9a 16 03 01 03
+1795980148.215035: nl80211: Scan frequency 2412 MHz
+1795980148.215036: nl80211: Scan frequency 2437 MHz
+1795980148.215036: Scan requested (ret=0) - scan timeout 20 seconds
+1795980148.215038: nl80211: Event message available
+1795980148.215038: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan8
+1795980148.215039: wlan8: nl80211: Scan trigger
+1795980148.215039: wlan8: Event SCAN_STARTED (47) received
+1795980148.215039: wlan8: Own scan request started a scan in 0.000003 seconds
+1795980148.215040: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=24
+1795980148.215040: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.215040: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=24
+1795980148.215040: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288209: RTM_NEWLINK: ifi_index=13 ifname=wlan8 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980148.288219: nl80211: Event message available
+1795980148.288219: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan8
+1795980148.288219: wlan8: nl80211: New scan results available
+1795980148.288220: nl80211: Scan probed for SSID ''
+1795980148.288220: nl80211: Scan included frequencies: 2412 2437
+1795980148.288220: wlan8: Event SCAN_RESULTS (3) received
+1795980148.288221: wlan8: Scan completed in 0.073181 seconds
+1795980148.288221: nl80211: Received scan results (2 BSSes)
+1795980148.288222: wlan8: BSS: Start scan result update 1
+1795980148.288222: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288223: MLD: mld ID=0, link ID=1
+1795980148.288223: MLD: valid_links=0x0003
+1795980148.288223: MLD: link=0, bssid=02:00:00:d2:f8:2b
+1795980148.288223: MLD: link=1, bssid=02:00:00:4b:e6:a1
+1795980148.288224: wlan8: BSS: Add new id 0 BSSID 02:00:00:d2:f8:2b SSID 'mld_ap_owe_two_link' freq 2412 MLD ADDR 02:00:00:00:07:00
+1795980148.288224: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=960 send_len=40
+1795980148.288224: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288224: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=40
+1795980148.288225: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288225: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288225: MLD: mld ID=0, link ID=0
+1795980148.288225: MLD: valid_links=0x0003
+1795980148.288226: MLD: link=0, bssid=02:00:00:d2:f8:2b
+1795980148.288226: MLD: link=1, bssid=02:00:00:4b:e6:a1
+1795980148.288226: wlan8: BSS: Add new id 1 BSSID 02:00:00:4b:e6:a1 SSID 'mld_ap_owe_two_link' freq 2437 MLD ADDR 02:00:00:00:07:00
+1795980148.288226: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=1920 send_len=40
+1795980148.288227: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288227: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=40
+1795980148.288227: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288228: BSS: last_scan_res_used=2/32
+1795980148.288228: wlan8: New scan results available (own=1 ext=0)
+1795980148.288228: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=2880 send_len=24
+1795980148.288228: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288229: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=1920 send_len=24
+1795980148.288229: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288229: wlan8: Radio work 'scan'@0x55000055f8e0 done in 0.073195 seconds
+1795980148.288230: wlan8: radio_work_free('scan'@0x55000055f8e0): num_active_works --> 0
+1795980148.288230: wlan8: Scan results matching the currently selected network
+1795980148.288230: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288230: wlan8: 0: 02:00:00:d2:f8:2b freq=2412 level=-50 snr=42 est_throughput=344206
+1795980148.288231: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288231: wlan8: 1: 02:00:00:4b:e6:a1 freq=2437 level=-50 snr=42 est_throughput=344206
+1795980148.288231: wlan8: Selecting BSS from priority group 0
+1795980148.288232: wlan8: 0: 02:00:00:d2:f8:2b ssid='mld_ap_owe_two_link' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-50 freq=2412 
+1795980148.288232: wlan8:    selected based on RSN IE
+1795980148.288232: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288233: wlan8:    selected BSS 02:00:00:d2:f8:2b ssid='mld_ap_owe_two_link'
+1795980148.288233: wlan8: Considering connect request: reassociate: 1  selected: 02:00:00:d2:f8:2b  bssid: 00:00:00:00:00:00  pending: 00:00:00:00:00:00  wpa_state: SCANNING  ssid=0x550000560590  current_ssid=0x550000560590
+1795980148.288234: wlan8: MLD: key_mgmt=0x400000
+1795980148.288234: wlan8: MLD: key_mgmt=0x400000
+1795980148.288235: wlan8: Request association with 02:00:00:d2:f8:2b
+1795980148.288235: TDLS: TDLS is allowed in the target BSS
+1795980148.288235: TDLS: TDLS channel switch allowed in the target BSS
+1795980148.288235: wlan8: No ongoing scan/p2p-scan found to abort
+1795980148.288236: wlan8: Add radio work 'sme-connect'@0x55000055f8e0
+1795980148.288236: wlan8: First radio work item in the queue - schedule start immediately
+1795980148.288238: wlan8: Starting radio work 'sme-connect'@0x55000055f8e0 after 0.000001 second wait
+1795980148.288238: wlan8: WPA: clearing own WPA/RSN IE
+1795980148.288238: wlan8: RSN: clearing own RSNXE
+1795980148.288239: wlan8: MLD: key_mgmt=0x400000
+1795980148.288239: wlan8: MLD: key_mgmt=0x400000
+1795980148.288240: MLD: In authentication
+1795980148.288240: MLD: valid_links=3, band_pref=0, bssid_pref=00:00:00:00:00:00
+1795980148.288240: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288240: wlan8: Automatic auth_alg selection: 0x1
+1795980148.288241: RSN: PMKSA cache search - network_ctx=0x550000560590 try_opportunistic=0 akmp=0x0
+1795980148.288241: RSN: Search for BSSID 02:00:00:00:07:00
+1795980148.288241: RSN: No PMKSA cache entry found
+1795980148.288241: wlan8: RSN: using IEEE 802.11i/D9.0
+1795980148.288242: wlan8: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 4194304 proto 2
+1795980148.288242: wlan8: WPA: Selected mgmt group cipher 32
+1795980148.288242: wlan8: WPA: clearing AP WPA IE
+1795980148.288242: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.288243: wlan8: WPA: clearing AP RSNXE
+1795980148.288243: wlan8: RSN: Clearing AP RSNE Override element
+1795980148.288243: wlan8: RSN: Clearing AP RSNE Override 2 element
+1795980148.288243: wlan8: RSN: Clearing AP RSNXE Override element
+1795980148.288244: wlan8: RSN: Clearing AP Security Profile element
+1795980148.288244: wlan8: WPA: AP group 0x10 network profile group 0x18; available group 0x10
+1795980148.288244: wlan8: WPA: using GTK CCMP
+1795980148.288245: wlan8: WPA: AP pairwise 0x10 network profile pairwise 0x18; available pairwise 0x10
+1795980148.288245: wlan8: WPA: using PTK CCMP
+1795980148.288245: wlan8: WPA: AP key_mgmt 0x400000 network profile key_mgmt 0x400000; available key_mgmt 0x400000
+1795980148.288245: wlan8: RSN: using KEY_MGMT OWE
+1795980148.288246: wlan8: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1795980148.288246: wlan8: WPA: using MGMT group cipher AES-128-CMAC
+1795980148.288246: WPA: Set own WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06
+1795980148.288246: RSN: Set own RSNXE default - hexdump(len=0):
+1795980148.288247: wlan8: SME: Selected AP supports MFP: require MFP
+1795980148.288247: RRM: Determining whether RRM can be used - device support: 0x10
+1795980148.288247: RRM: No RRM in network
+1795980148.288247: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.288248: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1795980148.288248: EAPOL: External notification - EAP success=0
+1795980148.288248: EAPOL: External notification - EAP fail=0
+1795980148.288248: EAPOL: External notification - portControl=Auto
+1795980148.288249: wlan8: Cancelling scan request
+1795980148.288249: wlan8: SME: Trying to authenticate with 02:00:00:d2:f8:2b (SSID='mld_ap_owe_two_link' freq=2412 MHz)
+1795980148.288249: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=3840 send_len=93
+1795980148.288249: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288250: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=2880 send_len=93
+1795980148.288250: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288250: EAPOL: External notification - portValid=0
+1795980148.288250: wlan8: State: SCANNING -> AUTHENTICATING
+1795980148.288251: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.288251: wlan8: Failed to get MLO link info
+1795980148.288251: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=4800 send_len=27
+1795980148.288251: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288252: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=3840 send_len=27
+1795980148.288252: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288252: wlan8: Shared frequencies (len=0): completed iteration
+1795980148.288252: P2P: Add operating class 81
+1795980148.288253: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.288253: P2P: Update channel list
+1795980148.288253: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.288253: P2P: cli_channels:
+1795980148.288254: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.288254: NAN: Configuring NAN DE: n=(1, 3), suspend=300, cycle=500
+1795980148.288255: nl80211: Data frame filter flags=0x4
+1795980148.288255: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.288255: wlan8: Failed to get MLO link info
+1795980148.288255: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=5760 send_len=27
+1795980148.288256: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288256: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=4800 send_len=27
+1795980148.288256: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288256: wlan8: Shared frequencies (len=0): completed iteration
+1795980148.288257: nl80211: Authenticate (ifindex=13)
+1795980148.288257:   * bssid=02:00:00:d2:f8:2b
+1795980148.288257:   * freq=2412
+1795980148.288257:   * SSID=mld_ap_owe_two_link
+1795980148.288258:   * IEs - hexdump(len=0): [NULL]
+1795980148.288258:   * Auth Type 0
+1795980148.288258:   * MLD: link_id=0, MLD addr=02:00:00:00:07:00
+1795980148.288258: nl80211: Authentication request sent successfully
+1795980148.288260: NAN: Suspend USD for 300 ms (passed=500 ms)
+1795980148.288260: NAN: diff_ms=300 ms
+1795980148.288260: nl80211: Event message available
+1795980148.288261: nl80211: Drv Event 19 (NL80211_CMD_NEW_STATION) received for wlan8
+1795980148.288261: nl80211: New station 02:00:00:00:07:00
+1795980148.288306: nl80211: Event message available
+1795980148.288306: nl80211: Ignored event 19 (NL80211_CMD_NEW_STATION) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.288307: nl80211: Event message available
+1795980148.288308: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.288309: nl80211: Event message available
+1795980148.288310: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan8
+1795980148.288310: nl80211: MLME event 37 (NL80211_CMD_AUTHENTICATE) on wlan8(02:00:00:00:08:00) A1=02:00:00:00:08:00 A2=02:00:00:00:07:00 on link_id=-1
+1795980148.288310: nl80211: MLME event frame - hexdump(len=42): b0 00 00 00 02 00 00 00 08 00 02 00 00 00 07 00 02 00 00 00 07 00 20 00 00 00 02 00 00 00 ff 0a 6b 00 00 07 02 00 00 00 07 00
+1795980148.288310: nl80211: Authenticate event
+1795980148.288311: wlan8: Event AUTH (10) received
+1795980148.288311: wlan8: SME: Authentication response: peer=02:00:00:00:07:00 auth_type=0 auth_transaction=2 status_code=0
+1795980148.288311: SME: Authentication response IEs - hexdump(len=12): ff 0a 6b 00 00 07 02 00 00 00 07 00
+1795980148.288311: MLD: MLD MAC address=02:00:00:00:07:00
+1795980148.288312: OWE: Try to use group 19
+1795980148.288312: OWE: Diffie-Hellman Parameter element - hexdump(len=37): ff 23 20 13 00 5d 37 13 fa 82 5d e0 69 60 cc 1b e3 c0 bd d7 63 67 9f b5 5f 77 de a5 73 e6 02 8a af 58 c7 53 e9
+1795980148.288312: SME: Association Request IEs - hexdump(len=102): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06 7f 0a 04 00 4a 02 01 40 00 c0 01 01 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80 ff 23 20 13 00 5d 37 13 fa 82 5d e0 69 60 cc 1b e3 c0 bd d7 63 67 9f b5 5f 77 de a5 73 e6 02 8a af 58 c7 53 e9
+1795980148.288312: wlan8: Trying to associate with 02:00:00:00:07:00 (SSID='mld_ap_owe_two_link' freq=2412 MHz)
+1795980148.288313: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=6720 send_len=85
+1795980148.288313: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288313: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=85
+1795980148.288313: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288314: wlan8: State: AUTHENTICATING -> ASSOCIATING
+1795980148.288314: nl80211: Set wlan8 operstate 0->0 (DORMANT)
+1795980148.288314: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980148.288314: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.288315: wlan8: Failed to get MLO link info
+1795980148.288315: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=7680 send_len=27
+1795980148.288315: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.288315: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=27
+1795980148.288316: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.288316: wlan8: Shared frequencies (len=0): completed iteration
+1795980148.288316: P2P: Add operating class 81
+1795980148.288316: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.288317: P2P: Update channel list
+1795980148.288317: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.288317: P2P: cli_channels:
+1795980148.288317: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.288318: WPA: set own WPA/RSN IE - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06
+1795980148.288318: wlan8: RSN: clearing own RSNXE
+1795980148.288318: MLD: In association. assoc_link_id=0, valid_links=0x3
+1795980148.288319: MLD: id=0, freq=2412, disabled=0, ies_len=0, 02:00:00:d2:f8:2b
+1795980148.288319: MLD: id=1, freq=2437, disabled=0, ies_len=0, 02:00:00:4b:e6:a1
+1795980148.288319: nl80211: Associate (ifindex=13)
+1795980148.288319:   * MLD: MLD addr=02:00:00:00:07:00
+1795980148.288320:   * SSID=mld_ap_owe_two_link
+1795980148.288320:   * IEs - hexdump(len=102): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06 7f 0a 04 00 4a 02 01 40 00 c0 01 01 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80 ff 23 20 13 00 5d 37 13 fa 82 5d e0 69 60 cc 1b e3 c0 bd d7 63 67 9f b5 5f 77 de a5 73 e6 02 8a af 58 c7 53 e9
+1795980148.288320:   * WPA Versions 0x2
+1795980148.288320:   * pairwise=0xfac04
+1795980148.288321:   * group=0xfac04
+1795980148.288321:   * akm[0]=0xfac12
+1795980148.288321:   * htcaps - hexdump(len=26): 63 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.288321:   * htcaps_mask - hexdump(len=26): 63 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.288322:   * vhtcaps - hexdump(len=12): 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.288322:   * vhtcaps_mask - hexdump(len=12): 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.288322: nl80211: Association request sent successfully
+1795980148.298244: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=5 linkmode=1 ifi_family=0 ifi_flags=0x11003 ([UP][LOWER_UP])
+1795980148.298272: nl80211: Event message available
+1795980148.298272: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.298274: nl80211: Event message available
+1795980148.298274: nl80211: Drv Event 38 (NL80211_CMD_ASSOCIATE) received for wlan8
+1795980148.298274: nl80211: MLME event 38 (NL80211_CMD_ASSOCIATE) on wlan8(02:00:00:00:08:00) A1=02:00:00:00:08:00 A2=02:00:00:00:07:00 on link_id=-1
+1795980148.298275: nl80211: MLME event frame - hexdump(len=474): 10 00 00 00 02 00 00 00 08 00 02 00 00 00 07 00 02 00 00 00 07 00 30 00 11 04 00 00 01 c0 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 2d 1a 0c 00 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 3d 16 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 07 24 f0 3f 00 91 fc ff 7f 0b 04 00 00 02 00 00 00 c0 01 40 10 5a 03 24 01 00 ff d3 6b b0 01 0d 02 00 00 00 07 00 00 01 81 00 01 20 00 c1 f1 09 14 02 00 00 4b e6 a1 64 00 00 00 00 00 00 00 00 00 00 02 01 11 04 00 00 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 2d 1a 0c 00 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 3d 16 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 07 24 f0 3f 00 b4 fc ff ff 11 6c 07 00 1c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 06 6a 40 11 00 00 00 7f 0b 04 00 00 02 00 00 00 c0 01 40 10 dd 18 00 50 f2 02 01 01 01 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00 ff 11 6c 07 00 1c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 06 6a 40 11 00 00 00 ff 23 20 13 00 12 51 5e d9 57 19 97 b5 46 57 04 e9 b9 41 91 e8 64 21 5c fa 74 3b 2e e4 29 96 f0 49 bb 14 08 8a dd 18 00 50 f2 02 01 01 01 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00
+1795980148.298275: nl80211: Associate event
+1795980148.298275: nl80211: MLO link 0 associated on 2412 MHz
+1795980148.298275: nl80211: Associated on 2412 MHz
+1795980148.298276: nl80211: MLO link 0 associated with 02:00:00:d2:f8:2b
+1795980148.298276: nl80211: Associated with 02:00:00:d2:f8:2b
+1795980148.298276: nl80211: MLO link 1 associated on 2437 MHz
+1795980148.298276: nl80211: Associated on 2437 MHz
+1795980148.298277: nl80211: MLO link 1 associated with 02:00:00:4b:e6:a1
+1795980148.298277: nl80211: Associated with 02:00:00:4b:e6:a1
+1795980148.298277: nl80211: Set drv->ssid based on scan res info to 'mld_ap_owe_two_link'
+1795980148.298277: wlan8: Event ASSOC (0) received
+1795980148.298278: wlan8: Association info event
+1795980148.298278: req_ies - hexdump(len=333): 00 13 6d 6c 64 5f 61 70 5f 6f 77 65 5f 74 77 6f 5f 6c 69 6e 6b 01 08 02 04 0b 16 0c 12 18 24 32 04 30 48 60 6c 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06 2d 1a fe 13 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 7f 0a 04 00 4a 02 01 40 00 c0 01 01 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 70 6b 00 01 09 02 00 00 00 08 00 00 00 00 62 31 00 07 ae 48 61 25 33 86 30 04 01 08 02 04 0b 16 0c 12 18 24 32 04 30 48 60 6c 2d 1a fe 13 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 11 6c 07 00 7c 00 00 fe ff ff 0f 01 00 88 88 88 00 00 ff 11 6c 07 00 7c 00 00 fe ff ff 0f 01 00 88 88 88 00 00 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80 ff 23 20 13 00 5d 37 13 fa 82 5d e0 69 60 cc 1b e3 c0 bd d7 63 67 9f b5 5f 77 de a5 73 e6 02 8a af 58 c7 53 e9 dd 07 00 50 f2 02 00 01 00
+1795980148.298278: resp_ies - hexdump(len=444): 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 2d 1a 0c 00 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 3d 16 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 07 24 f0 3f 00 91 fc ff 7f 0b 04 00 00 02 00 00 00 c0 01 40 10 5a 03 24 01 00 ff d3 6b b0 01 0d 02 00 00 00 07 00 00 01 81 00 01 20 00 c1 f1 09 14 02 00 00 4b e6 a1 64 00 00 00 00 00 00 00 00 00 00 02 01 11 04 00 00 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 2d 1a 0c 00 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 3d 16 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 07 24 f0 3f 00 b4 fc ff ff 11 6c 07 00 1c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 06 6a 40 11 00 00 00 7f 0b 04 00 00 02 00 00 00 c0 01 40 10 dd 18 00 50 f2 02 01 01 01 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00 ff 11 6c 07 00 1c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 06 6a 40 11 00 00 00 ff 23 20 13 00 12 51 5e d9 57 19 97 b5 46 57 04 e9 b9 41 91 e8 64 21 5c fa 74 3b 2e e4 29 96 f0 49 bb 14 08 8a dd 18 00 50 f2 02 01 01 01 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00
+1795980148.298278: WNM: BSS Max Idle Period: 292 (* 1000 TU)
+1795980148.298279: wlan8: freq=2412 MHz
+1795980148.298279: MLD: sub element: len=100, sub_elem_len=98, Fragment subelems=0
+1795980148.298279: MLD: sub element: len=100, sub_elem_len=98, Fragment subelems=0
+1795980148.298280: MLD: link: sub_elem_len=87
+1795980148.298280: MLD: sub element: len=195, sub_elem_len=193, Fragment subelems=0
+1795980148.298280: MLD: link: sub_elem_len=167
+1795980148.298280: WPA: set own WPA/RSN IE - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06
+1795980148.298281: wlan8: RSN: PMKID from assoc IE not found from PMKSA cache
+1795980148.298281: wlan8: RSN: clearing own RSNXE
+1795980148.298281: OWE: DH shared secret - hexdump(len=32): 32 81 66 c5 19 b4 9f 43 a8 7e e4 23 fb 5f 31 1d 6a f2 c6 b1 9f f7 d9 86 84 ea 2a 6e 33 25 e2 19
+1795980148.298282: OWE: prk - hexdump(len=32): 94 b5 1c a2 b4 96 ee a8 43 2d 86 2f 15 9f 6b 6d ce 84 7f 7d cb 43 c2 e6 0a 77 6e 2b c8 be 47 56
+1795980148.298282: OWE: PMK - hexdump(len=32): d5 1d e3 ce 10 c1 c6 06 ff ef af c9 c0 7d 70 ff 57 be 8f 9f b5 aa ab 03 f9 d9 b0 54 12 fe 9a 23
+1795980148.298282: OWE: PMKID - hexdump(len=16): de ec b3 18 21 f9 db 07 5f ea 76 0f 72 ab f8 e0
+1795980148.298283: RSN: Added PMKSA cache entry for 02:00:00:00:07:00 spa=02:00:00:00:08:00 network_ctx=0x550000560590 akmp=0x400000
+1795980148.298284: wlan8: PMKSA-CACHE-ADDED 02:00:00:00:07:00 0
+1795980148.298284: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=8640 send_len=37
+1795980148.298284: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298284: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=37
+1795980148.298285: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298285: nl80211: Add PMKID for 02:00:00:00:07:00
+1795980148.298285: nl80211: NL80211_CMD_SET_PMKSA with skip_pmk=false pmk_len=32
+1795980148.298285: nl80211: NL80211_CMD_SET_PMKSA failed: -95 (Operation not supported)
+1795980148.298286: wlan8: State: ASSOCIATING -> ASSOCIATED
+1795980148.298286: nl80211: Set wlan8 operstate 0->0 (DORMANT)
+1795980148.298286: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980148.298286: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.298287: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.298287: wlan8: freq[0]: 2412, flags=0x1
+1795980148.298287: P2P: Add operating class 81
+1795980148.298287: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.298288: P2P: Update channel list
+1795980148.298288: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.298288: P2P: cli_channels:
+1795980148.298288: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.298289: wlan8: Associated to a new BSS: BSSID=02:00:00:00:07:00
+1795980148.298289: nl80211: Received scan results (0 BSSes)
+1795980148.298290: wlan8: BSS: Start scan result update 2
+1795980148.298290: wlan8: Associated with 02:00:00:00:07:00
+1795980148.298290: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=9600 send_len=33
+1795980148.298291: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298291: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=33
+1795980148.298291: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298291: wlan8: WPA: Association event - clear replay counter
+1795980148.298292: wlan8: WPA: Clear old PTK
+1795980148.298292: TDLS: Remove peers on association
+1795980148.298292: MLO link[0]: RSN: Set AP RSNE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.298293: MLO link[1]: RSN: Set AP RSNE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.298293: EAPOL: External notification - portEnabled=0
+1795980148.298293: EAPOL: External notification - portValid=0
+1795980148.298293: EAPOL: External notification - EAP success=0
+1795980148.298294: EAPOL: External notification - portEnabled=1
+1795980148.298294: EAPOL: SUPP_PAE entering state CONNECTING
+1795980148.298294: EAPOL: SUPP_BE entering state IDLE
+1795980148.298294: wlan8: Setting authentication timeout: 10 sec 0 usec
+1795980148.298295: wlan8: Cancelling scan request
+1795980148.298295: WMM AC: AC mandatory: AC_BE=0 AC_BK=0 AC_VI=0 AC_VO=0
+1795980148.298295: WMM AC: U-APSD queues=0x0
+1795980148.298296: WMM AC: Valid WMM association, WMM AC is enabled
+1795980148.298296: wlan8: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+1795980148.298296: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=10560 send_len=40
+1795980148.298296: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298297: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=1920 send_len=40
+1795980148.298297: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298298: nl80211: Event message available
+1795980148.298299: nl80211: Drv Event 46 (NL80211_CMD_CONNECT) received for wlan8
+1795980148.298299: nl80211: Ignore connect event (cmd=46) when using userspace SME
+1795980148.298339: nl80211: Event message available
+1795980148.298339: nl80211: Ignored event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.298339: nl80211: Event message available
+1795980148.298340: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan8
+1795980148.298340: wlan8: Event EAPOL_RX (23) received
+1795980148.298340: wlan8: RX EAPOL from 02:00:00:00:07:00 (encrypted=0)
+1795980148.298340: RX EAPOL - hexdump(len=111): 02 03 00 6b 02 00 88 00 10 00 00 00 00 00 00 00 01 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0c dd 0a 00 0f ac 03 02 00 00 00 07 00
+1795980148.298341: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=11520 send_len=30
+1795980148.298341: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298341: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=30
+1795980148.298341: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298342: wlan8: Setting authentication timeout: 10 sec 0 usec
+1795980148.298342: wlan8: IEEE 802.1X RX: version=2 type=3 length=107
+1795980148.298342: WPA: RX EAPOL-Key - hexdump(len=111): 02 03 00 6b 02 00 88 00 10 00 00 00 00 00 00 00 01 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0c dd 0a 00 0f ac 03 02 00 00 00 07 00
+1795980148.298343: wlan8:   EAPOL-Key type=2
+1795980148.298343: wlan8:   key_info 0x88 (ver=0 keyidx=0 rsvd=0 Pairwise Ack)
+1795980148.298343: wlan8:   key_length=16 key_data_length=12
+1795980148.298343:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 01
+1795980148.298344:   key_nonce - hexdump(len=32): 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f
+1795980148.298344:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.298344:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.298344:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.298345:   key_mic - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.298345: wlan8: WPA: RX message 1 of 4-Way Handshake from 02:00:00:00:07:00 (ver=0)
+1795980148.298345: RSN: msg 1/4 key data - hexdump(len=12): dd 0a 00 0f ac 03 02 00 00 00 07 00
+1795980148.298346: WPA: MAC Address in EAPOL-Key: 02:00:00:00:07:00
+1795980148.298346: wlan8: State: ASSOCIATED -> 4WAY_HANDSHAKE
+1795980148.298346: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.298346: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.298347: wlan8: freq[0]: 2412, flags=0x1
+1795980148.298347: P2P: Add operating class 81
+1795980148.298347: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.298347: P2P: Update channel list
+1795980148.298348: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.298348: P2P: cli_channels:
+1795980148.298348: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.298349: WPA: Renewed SNonce - hexdump(len=32): 81 31 c1 e0 b1 91 63 f5 59 3b 45 37 01 f5 3c 8a 79 06 dd be 7d 3a f5 d3 22 e6 2c 98 a1 b9 b7 0c
+1795980148.298350: WPA: PTK derivation using PRF(SHA256)
+1795980148.298350: WPA: PTK derivation - A1=02:00:00:00:08:00 A2=02:00:00:00:07:00
+1795980148.298350: WPA: Nonce1 - hexdump(len=32): 81 31 c1 e0 b1 91 63 f5 59 3b 45 37 01 f5 3c 8a 79 06 dd be 7d 3a f5 d3 22 e6 2c 98 a1 b9 b7 0c
+1795980148.298350: WPA: Nonce2 - hexdump(len=32): 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f
+1795980148.298351: WPA: PMK - hexdump(len=32): d5 1d e3 ce 10 c1 c6 06 ff ef af c9 c0 7d 70 ff 57 be 8f 9f b5 aa ab 03 f9 d9 b0 54 12 fe 9a 23
+1795980148.298351: WPA: PTK - hexdump(len=48): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0 bc d2 b6 e9 b0 af b1 c6 20 36 b2 52 00 48 f8 01 7f 0a 8e ea 2f 59 bc 0b 59 44 69 5f d8 8f 71 d8
+1795980148.298351: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298351: WPA: KEK - hexdump(len=16): bc d2 b6 e9 b0 af b1 c6 20 36 b2 52 00 48 f8 01
+1795980148.298352: WPA: TK - hexdump(len=16): 7f 0a 8e ea 2f 59 bc 0b 59 44 69 5f d8 8f 71 d8
+1795980148.298352: MLO: Add MAC KDE into EAPOL-Key 2/4
+1795980148.298352: Add MLO Link KDE(s) into EAPOL-Key 2/4
+1795980148.298352: MLO: Add MLO Link 1 KDE in EAPOL-Key 2/4
+1795980148.298353: WPA: WPA IE for msg 2/4 - hexdump(len=53): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06 dd 0a 00 0f ac 03 02 00 00 00 08 00 dd 0b 00 0f ac 13 01 ae 48 61 25 33 86
+1795980148.298353: WPA: Replay Counter - hexdump(len=8): 00 00 00 00 00 00 00 01
+1795980148.298353: wlan8: WPA: Sending EAPOL-Key 2/4
+1795980148.298353: WPA: Send EAPOL-Key frame to 02:00:00:00:07:00 ver=0 mic_len=16 key_mgmt=0x400000
+1795980148.298354: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980148.298354: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298354: RSN: EAPOL-Key MIC - hexdump(len=16): 84 88 3c db 4f 30 df 67 46 6d 3e 1a 0e 04 4e f0
+1795980148.298354: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298355: WPA: Derived Key MIC - hexdump(len=16): 84 88 3c db 4f 30 df 67 46 6d 3e 1a 0e 04 4e f0
+1795980148.298355: WPA: TX EAPOL-Key - hexdump(len=152): 01 03 00 94 02 01 08 00 00 00 00 00 00 00 00 00 01 81 31 c1 e0 b1 91 63 f5 59 3b 45 37 01 f5 3c 8a 79 06 dd be 7d 3a f5 d3 22 e6 2c 98 a1 b9 b7 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 84 88 3c db 4f 30 df 67 46 6d 3e 1a 0e 04 4e f0 00 35 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06 dd 0a 00 0f ac 03 02 00 00 00 08 00 dd 0b 00 0f ac 13 01 ae 48 61 25 33 86
+1795980148.298355: nl80211: Send over control port dest=02:00:00:00:07:00 proto=0x888e len=152 no_encrypt=1
+1795980148.298355: nl80211: tx_control_port cookie=0x1
+1795980148.298357: nl80211: Event message available
+1795980148.298357: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan8
+1795980148.298358: nl80211: Control port TX status (ack=1), cookie=1
+1795980148.298358: wlan8: Event EAPOL_TX_STATUS (37) received
+1795980148.298406: nl80211: Event message available
+1795980148.298406: nl80211: Ignored event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.298406: nl80211: Event message available
+1795980148.298407: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan8
+1795980148.298407: wlan8: Event EAPOL_RX (23) received
+1795980148.298407: wlan8: RX EAPOL from 02:00:00:00:07:00 (encrypted=0)
+1795980148.298407: RX EAPOL - hexdump(len=371): 02 03 01 6f 02 13 c8 00 10 00 00 00 00 00 00 00 02 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 8b 10 61 74 f2 5c bb 5b 51 bb 90 74 b6 94 67 01 10 72 40 98 d5 6a 40 b7 b1 54 4f 09 c3 94 81 26 65 70 d3 ce 85 4e f7 79 48 af 9b e2 d3 8d 6f 23 64 8e 26 92 51 03 db 45 c4 da dd d9 0c 96 33 54 01 ee 92 93 a3 31 9e 57 68 a9 12 c8 93 b7 c7 50 dc f8 af 59 b2 2e 0f b3 5c 52 9d 0e 9e 59 73 73 0f 00 e7 0c 99 39 02 7c 20 38 8c 3d 9b 58 43 f8 1d 58 10 11 d9 0c 11 1e bb f7 37 fc ff 24 f6 fd 4a de 82 8e 23 32 99 67 01 22 2d 12 10 e7 69 ac ed a2 9a 2c 48 13 70 bc f1 a5 09 ba 2d 7a 41 3d ce 58 e0 18 34 85 f6 06 73 e4 df 34 2c 50 7d 02 3f cf 79 7a 58 8c 86 d0 0f ee f1 b9 f5 25 7c d4 f3 86 e0 1d e7 16 49 3c b7 84 37 d8 b6 35 36 24 62 d1 eb c6 45 d1 a7 56 75 aa a8 8d a1 7c 19 27 cd f9 b7 a8 f8 c3 ce 6b c8 55 ec 89 0d af 17 95 93 ad 6e 50 2c e3 67 c2 73 de 91 60 db 82 d8 70 25 5d 56 12 60 70 66 a8 e7 f7 8e ce 0a 55 3d 67 f2 96 0a e1 c6 22 f4 df ec 75 f8 87 33 97 27 24 f0
+1795980148.298408: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=12480 send_len=30
+1795980148.298408: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298408: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=30
+1795980148.298408: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298409: wlan8: IEEE 802.1X RX: version=2 type=3 length=367
+1795980148.298409: WPA: RX EAPOL-Key - hexdump(len=371): 02 03 01 6f 02 13 c8 00 10 00 00 00 00 00 00 00 02 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 14 8b 10 61 74 f2 5c bb 5b 51 bb 90 74 b6 94 67 01 10 72 40 98 d5 6a 40 b7 b1 54 4f 09 c3 94 81 26 65 70 d3 ce 85 4e f7 79 48 af 9b e2 d3 8d 6f 23 64 8e 26 92 51 03 db 45 c4 da dd d9 0c 96 33 54 01 ee 92 93 a3 31 9e 57 68 a9 12 c8 93 b7 c7 50 dc f8 af 59 b2 2e 0f b3 5c 52 9d 0e 9e 59 73 73 0f 00 e7 0c 99 39 02 7c 20 38 8c 3d 9b 58 43 f8 1d 58 10 11 d9 0c 11 1e bb f7 37 fc ff 24 f6 fd 4a de 82 8e 23 32 99 67 01 22 2d 12 10 e7 69 ac ed a2 9a 2c 48 13 70 bc f1 a5 09 ba 2d 7a 41 3d ce 58 e0 18 34 85 f6 06 73 e4 df 34 2c 50 7d 02 3f cf 79 7a 58 8c 86 d0 0f ee f1 b9 f5 25 7c d4 f3 86 e0 1d e7 16 49 3c b7 84 37 d8 b6 35 36 24 62 d1 eb c6 45 d1 a7 56 75 aa a8 8d a1 7c 19 27 cd f9 b7 a8 f8 c3 ce 6b c8 55 ec 89 0d af 17 95 93 ad 6e 50 2c e3 67 c2 73 de 91 60 db 82 d8 70 25 5d 56 12 60 70 66 a8 e7 f7 8e ce 0a 55 3d 67 f2 96 0a e1 c6 22 f4 df ec 75 f8 87 33 97 27 24 f0
+1795980148.298409: wlan8:   EAPOL-Key type=2
+1795980148.298410: wlan8:   key_info 0x13c8 (ver=0 keyidx=0 rsvd=0 Pairwise Install Ack MIC Secure Encr)
+1795980148.298410: wlan8:   key_length=16 key_data_length=272
+1795980148.298410:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 02
+1795980148.298410:   key_nonce - hexdump(len=32): 01 1a 91 0c 03 6a 82 b8 d1 2d 50 2c 18 98 c7 60 bf b0 22 e0 20 0e f0 8d 3c 87 b6 c9 07 72 61 9f
+1795980148.298411:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.298411:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.298411:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.298411:   key_mic - hexdump(len=16): 14 8b 10 61 74 f2 5c bb 5b 51 bb 90 74 b6 94 67
+1795980148.298412: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980148.298412: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298412: RSN: EAPOL-Key MIC - hexdump(len=16): 14 8b 10 61 74 f2 5c bb 5b 51 bb 90 74 b6 94 67
+1795980148.298412: RSN: encrypted key data - hexdump(len=272): 72 40 98 d5 6a 40 b7 b1 54 4f 09 c3 94 81 26 65 70 d3 ce 85 4e f7 79 48 af 9b e2 d3 8d 6f 23 64 8e 26 92 51 03 db 45 c4 da dd d9 0c 96 33 54 01 ee 92 93 a3 31 9e 57 68 a9 12 c8 93 b7 c7 50 dc f8 af 59 b2 2e 0f b3 5c 52 9d 0e 9e 59 73 73 0f 00 e7 0c 99 39 02 7c 20 38 8c 3d 9b 58 43 f8 1d 58 10 11 d9 0c 11 1e bb f7 37 fc ff 24 f6 fd 4a de 82 8e 23 32 99 67 01 22 2d 12 10 e7 69 ac ed a2 9a 2c 48 13 70 bc f1 a5 09 ba 2d 7a 41 3d ce 58 e0 18 34 85 f6 06 73 e4 df 34 2c 50 7d 02 3f cf 79 7a 58 8c 86 d0 0f ee f1 b9 f5 25 7c d4 f3 86 e0 1d e7 16 49 3c b7 84 37 d8 b6 35 36 24 62 d1 eb c6 45 d1 a7 56 75 aa a8 8d a1 7c 19 27 cd f9 b7 a8 f8 c3 ce 6b c8 55 ec 89 0d af 17 95 93 ad 6e 50 2c e3 67 c2 73 de 91 60 db 82 d8 70 25 5d 56 12 60 70 66 a8 e7 f7 8e ce 0a 55 3d 67 f2 96 0a e1 c6 22 f4 df ec 75 f8 87 33 97 27 24 f0
+1795980148.298413: WPA: Decrypt Key Data using AES-UNWRAP (KEK length 16)
+1795980148.298413: WPA: decrypted EAPOL-Key key data - hexdump(len=264): dd 0a 00 0f ac 03 02 00 00 00 07 00 dd 21 00 0f ac 13 10 02 00 00 d2 f8 2b 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 dd 21 00 0f ac 13 11 02 00 00 4b e6 a1 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 dd 1b 00 0f ac 10 02 00 00 00 00 00 00 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64 dd 1b 00 0f ac 10 12 00 00 00 00 00 00 f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 00 39 95 75 1e 6a a2 12 55 ca a3 5f d9 64 02 79 54 dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 10 a8 49 2b cf 4b e0 19 88 eb bb 8e e1 fb c8 9b 11 dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 00 27 9f 85 7d 9f d5 30 b6 35 90 e1 9f e9 a0 3c 33 dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 10 b6 3f 23 22 0d 63 6f 69 60 32 99 c8 a6 ea c8 6a
+1795980148.298413: wlan8: State: 4WAY_HANDSHAKE -> 4WAY_HANDSHAKE
+1795980148.298413: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.298414: wlan8: RSN: RX message 3 of 4-Way Handshake from 02:00:00:00:07:00 (ver=0) (MLO)
+1795980148.298414: WPA: IE KeyData - hexdump(len=264): dd 0a 00 0f ac 03 02 00 00 00 07 00 dd 21 00 0f ac 13 10 02 00 00 d2 f8 2b 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 dd 21 00 0f ac 13 11 02 00 00 4b e6 a1 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 dd 1b 00 0f ac 10 02 00 00 00 00 00 00 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64 dd 1b 00 0f ac 10 12 00 00 00 00 00 00 f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 00 39 95 75 1e 6a a2 12 55 ca a3 5f d9 64 02 79 54 dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 10 a8 49 2b cf 4b e0 19 88 eb bb 8e e1 fb c8 9b 11 dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 00 27 9f 85 7d 9f d5 30 b6 35 90 e1 9f e9 a0 3c 33 dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 10 b6 3f 23 22 0d 63 6f 69 60 32 99 c8 a6 ea c8 6a
+1795980148.298414: WPA: MAC Address in EAPOL-Key: 02:00:00:00:07:00
+1795980148.298414: RSN: Link ID 0 - MLO Link KDE in EAPOL-Key - hexdump(len=35): dd 21 00 0f ac 13 10 02 00 00 d2 f8 2b 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.298415: RSN: Link ID 1 - MLO Link KDE in EAPOL-Key - hexdump(len=35): dd 21 00 0f ac 13 11 02 00 00 4b e6 a1 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.298415: RSN: Link ID 0 - MLO GTK KDE in EAPOL-Key - hexdump(len=29): dd 1b 00 0f ac 10 02 00 00 00 00 00 00 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64
+1795980148.298415: RSN: Link ID 1 - MLO GTK KDE in EAPOL-Key - hexdump(len=29): dd 1b 00 0f ac 10 12 00 00 00 00 00 00 f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f
+1795980148.298415: RSN: Link ID 0 - MLO IGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 00 39 95 75 1e 6a a2 12 55 ca a3 5f d9 64 02 79 54
+1795980148.298416: RSN: Link ID 1 - MLO IGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 11 05 00 00 00 00 00 00 00 10 a8 49 2b cf 4b e0 19 88 eb bb 8e e1 fb c8 9b 11
+1795980148.298416: RSN: Link ID 0 - MLO BIGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 00 27 9f 85 7d 9f d5 30 b6 35 90 e1 9f e9 a0 3c 33
+1795980148.298416: RSN: Link ID 1 - MLO BIGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 12 07 00 00 00 00 00 00 00 10 b6 3f 23 22 0d 63 6f 69 60 32 99 c8 a6 ea c8 6a
+1795980148.298416: wlan8: WPA: Installing next TK to the driver
+1795980148.298417: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=3 addr=0x5500004ed230 key_idx=0 set_tx=1 seq_len=6 key_len=16 key_flag=0xa4 link_id=-1
+1795980148.298417: nl80211: set_key for the next TK for RX-only - ignored
+1795980148.298417: MLO: Add MAC KDE into EAPOL-Key 4/4
+1795980148.298417: wlan8: WPA: Sending EAPOL-Key 4/4
+1795980148.298418: WPA: Send EAPOL-Key frame to 02:00:00:00:07:00 ver=0 mic_len=16 key_mgmt=0x400000
+1795980148.298418: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980148.298418: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298418: RSN: EAPOL-Key MIC - hexdump(len=16): 45 38 24 55 f4 c5 17 dd 83 c6 7d 39 38 d7 9f 62
+1795980148.298419: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.298419: WPA: Derived Key MIC - hexdump(len=16): 45 38 24 55 f4 c5 17 dd 83 c6 7d 39 38 d7 9f 62
+1795980148.298419: WPA: TX EAPOL-Key - hexdump(len=111): 01 03 00 6b 02 03 08 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 45 38 24 55 f4 c5 17 dd 83 c6 7d 39 38 d7 9f 62 00 0c dd 0a 00 0f ac 03 02 00 00 00 08 00
+1795980148.298419: nl80211: Send over control port dest=02:00:00:00:07:00 proto=0x888e len=111 no_encrypt=1
+1795980148.298420: nl80211: tx_control_port cookie=0x2
+1795980148.298420: wlan8: WPA: Installing TK to the driver
+1795980148.298420: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=3 addr=0x5500004ed230 key_idx=0 set_tx=1 seq_len=6 key_len=16 key_flag=0x2c link_id=-1
+1795980148.298421: nl80211: NEW_KEY
+1795980148.298421: nl80211: KEY_DATA - hexdump(len=16): 7f 0a 8e ea 2f 59 bc 0b 59 44 69 5f d8 8f 71 d8
+1795980148.298421: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298421:    addr=02:00:00:00:07:00
+1795980148.298422:    pairwise key
+1795980148.298422: Added PTKSA cache entry addr=02:00:00:00:07:00 cipher=16
+1795980148.298423: EAPOL: External notification - portValid=1
+1795980148.298423: wlan8: State: 4WAY_HANDSHAKE -> GROUP_HANDSHAKE
+1795980148.298423: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.298424: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.298424: wlan8: freq[0]: 2412, flags=0x1
+1795980148.298424: P2P: Add operating class 81
+1795980148.298424: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.298425: P2P: Update channel list
+1795980148.298425: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.298425: P2P: cli_channels:
+1795980148.298425: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.298426: MLO link[0]: RSN: received GTK in pairwise handshake - hexdump(len=23): 02 00 00 00 00 00 00 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64
+1795980148.298426: MLO link[0]: RSN: Group Key - hexdump(len=16): 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64
+1795980148.298426: wlan8: RSN: Installing GTK to the driver (link_id=0 keyidx=2 tx=0 len=16)
+1795980148.298426: MLO link[0]: RSN: RSC - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298427: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=3 addr=0x55000034423c key_idx=2 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.298427: nl80211: NEW_KEY
+1795980148.298427: nl80211: KEY_DATA - hexdump(len=16): 33 8f af 41 7a 59 94 5e 5b 91 ea d3 3a ed 4d 64
+1795980148.298427: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298428:    broadcast key
+1795980148.298428: nl80211: Link ID 0
+1795980148.298428: MLO link[1]: RSN: received GTK in pairwise handshake - hexdump(len=23): 12 00 00 00 00 00 00 f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f
+1795980148.298428: MLO link[1]: RSN: Group Key - hexdump(len=16): f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f
+1795980148.298429: wlan8: RSN: Installing GTK to the driver (link_id=1 keyidx=2 tx=0 len=16)
+1795980148.298429: MLO link[1]: RSN: RSC - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298429: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=3 addr=0x55000034423c key_idx=2 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=1
+1795980148.298429: nl80211: NEW_KEY
+1795980148.298430: nl80211: KEY_DATA - hexdump(len=16): f6 df 79 ba c0 cd 91 f9 78 e0 4f 8b 15 46 dd 5f
+1795980148.298430: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298430:    broadcast key
+1795980148.298431: nl80211: Link ID 1
+1795980148.298431: wlan8: RSN: MLO Link 0 IGTK keyid 5 pn 000000000000
+1795980148.298431: MLO link[0]: RSN: IGTK - hexdump(len=16): 39 95 75 1e 6a a2 12 55 ca a3 5f d9 64 02 79 54
+1795980148.298431: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=5 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.298432: nl80211: NEW_KEY
+1795980148.298432: nl80211: KEY_DATA - hexdump(len=16): 39 95 75 1e 6a a2 12 55 ca a3 5f d9 64 02 79 54
+1795980148.298432: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298432:    broadcast key
+1795980148.298433: nl80211: Link ID 0
+1795980148.298433: wlan8: RSN: MLO Link 0 BIGTK keyid 7 pn 000000000000
+1795980148.298433: MLO link[0]: RSN: BIGTK - hexdump(len=16): 27 9f 85 7d 9f d5 30 b6 35 90 e1 9f e9 a0 3c 33
+1795980148.298433: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=7 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.298434: nl80211: NEW_KEY
+1795980148.298434: nl80211: KEY_DATA - hexdump(len=16): 27 9f 85 7d 9f d5 30 b6 35 90 e1 9f e9 a0 3c 33
+1795980148.298434: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298434:    broadcast key
+1795980148.298435: nl80211: Link ID 0
+1795980148.298435: wlan8: RSN: MLO Link 1 IGTK keyid 5 pn 000000000000
+1795980148.298435: MLO link[1]: RSN: IGTK - hexdump(len=16): a8 49 2b cf 4b e0 19 88 eb bb 8e e1 fb c8 9b 11
+1795980148.298435: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=5 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=1
+1795980148.298436: nl80211: NEW_KEY
+1795980148.298436: nl80211: KEY_DATA - hexdump(len=16): a8 49 2b cf 4b e0 19 88 eb bb 8e e1 fb c8 9b 11
+1795980148.298436: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298436:    broadcast key
+1795980148.298437: nl80211: Link ID 1
+1795980148.298437: wlan8: RSN: MLO Link 1 BIGTK keyid 7 pn 000000000000
+1795980148.298437: MLO link[1]: RSN: BIGTK - hexdump(len=16): b6 3f 23 22 0d 63 6f 69 60 32 99 c8 a6 ea c8 6a
+1795980148.298437: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=7 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=1
+1795980148.298438: nl80211: NEW_KEY
+1795980148.298438: nl80211: KEY_DATA - hexdump(len=16): b6 3f 23 22 0d 63 6f 69 60 32 99 c8 a6 ea c8 6a
+1795980148.298438: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.298438:    broadcast key
+1795980148.298439: nl80211: Link ID 1
+1795980148.298439: wlan8: WPA: Key negotiation completed with 02:00:00:00:07:00 [PTK=CCMP GTK=CCMP]
+1795980148.298439: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=13440 send_len=73
+1795980148.298439: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298440: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=73
+1795980148.298440: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298440: wlan8: Cancelling authentication timeout
+1795980148.298440: wlan8: State: GROUP_HANDSHAKE -> COMPLETED
+1795980148.298441: wlan8: Radio work 'sme-connect'@0x55000055f8e0 done in 0.010203 seconds
+1795980148.298441: wlan8: radio_work_free('sme-connect'@0x55000055f8e0): num_active_works --> 0
+1795980148.298442: wlan8: CTRL-EVENT-CONNECTED - Connection to 02:00:00:00:07:00 completed [id=0 id_str=] ap_mld_addr=02:00:00:00:07:00
+1795980148.298442: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=14400 send_len=109
+1795980148.298442: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.298442: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=1920 send_len=109
+1795980148.298443: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.298443: nl80211: Set wlan8 operstate 0->1 (UP)
+1795980148.298443: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=6 (IF_OPER_UP)
+1795980148.298443: RSN: PMKSA cache search - network_ctx=0x550000560590 try_opportunistic=0 akmp=0x0
+1795980148.298444: RSN: Search for BSSID 02:00:00:00:07:00
+1795980148.298444: RSN: PMKSA cache entry found - PMKID - hexdump(len=16): de ec b3 18 21 f9 db 07 5f ea 76 0f 72 ab f8 e0
+1795980148.298444: RSN: Trying to use cached PMKSA
+1795980148.298444: wlan8: RSN: using IEEE 802.11i/D9.0
+1795980148.298445: wlan8: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 4194304 proto 2
+1795980148.298445: wlan8: WPA: Selected mgmt group cipher 32
+1795980148.298445: wlan8: WPA: clearing AP WPA IE
+1795980148.298445: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.298446: wlan8: WPA: clearing AP RSNXE
+1795980148.298446: wlan8: RSN: Clearing AP RSNE Override element
+1795980148.298446: wlan8: RSN: Clearing AP RSNE Override 2 element
+1795980148.298446: wlan8: RSN: Clearing AP RSNXE Override element
+1795980148.298447: wlan8: RSN: Clearing AP Security Profile element
+1795980148.298447: wlan8: WPA: AP group 0x10 network profile group 0x18; available group 0x10
+1795980148.298447: wlan8: WPA: using GTK CCMP
+1795980148.298447: wlan8: WPA: AP pairwise 0x10 network profile pairwise 0x18; available pairwise 0x10
+1795980148.298448: wlan8: WPA: using PTK CCMP
+1795980148.298448: wlan8: WPA: AP key_mgmt 0x400000 network profile key_mgmt 0x400000; available key_mgmt 0x400000
+1795980148.298448: wlan8: RSN: using KEY_MGMT OWE
+1795980148.298448: wlan8: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1795980148.298449: wlan8: WPA: using MGMT group cipher AES-128-CMAC
+1795980148.298449: WPA: Set own WPA IE default - hexdump(len=44): 30 2a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 01 00 de ec b3 18 21 f9 db 07 5f ea 76 0f 72 ab f8 e0 00 0f ac 06
+1795980148.298449: WPA: Leave previously set WPA IE default - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 00 00 00 0f ac 06
+1795980148.298449: RSN: Set own RSNXE default - hexdump(len=0):
+1795980148.298450: wlan8: Automatic auth_alg selection: 0x1
+1795980148.298450: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980148.298450: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1795980148.298450: nl80211: Data frame filter flags=0x4
+1795980148.298451: OWE: Try to use group 19
+1795980148.298451: OWE: Diffie-Hellman Parameter element - hexdump(len=37): ff 23 20 13 00 bc ac 6b 40 04 ae 3f 80 57 49 5e f6 d9 6c 3f 89 5e 49 cd 5e 8e dc 95 e5 c7 77 44 41 71 14 39 ac
+1795980148.298451: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.298451: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.298452: wlan8: freq[0]: 2412, flags=0x1
+1795980148.298452: P2P: Add operating class 81
+1795980148.298452: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.298453: P2P: Update channel list
+1795980148.298453: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.298453: P2P: cli_channels:
+1795980148.298453: SSID not yet verified; try to verify using beacon protection
+1795980148.298454: nl80211: Received scan results (0 BSSes)
+1795980148.298454: wlan8: BSS: Start scan result update 3
+1795980148.298455: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.298455: EAPOL: External notification - portValid=1
+1795980148.298455: EAPOL: External notification - EAP success=1
+1795980148.298455: EAPOL: SUPP_PAE entering state AUTHENTICATING
+1795980148.298456: EAPOL: SUPP_BE entering state SUCCESS
+1795980148.298456: EAP: EAP entering state DISABLED
+1795980148.298456: EAPOL: SUPP_PAE entering state AUTHENTICATED
+1795980148.298456: EAPOL: Supplicant port status: Authorized
+1795980148.298457: nl80211: Set supplicant port authorized for 02:00:00:00:07:00
+1795980148.298457: EAPOL: SUPP_BE entering state IDLE
+1795980148.298457: EAPOL authentication completed - result=SUCCESS
+1795980148.298457: nl80211: Set rekey offload
+1795980148.298458: nl80211: Driver does not support rekey offload
+1795980148.298459: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=6 linkmode=1 ifi_family=0 ifi_flags=0x11043 ([UP][RUNNING][LOWER_UP])
+1795980148.298494: nl80211: Event message available
+1795980148.298494: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan8
+1795980148.298494: nl80211: Control port TX status (ack=1), cookie=2
+1795980148.298495: wlan8: Event EAPOL_TX_STATUS (37) received
+1795980148.298509: EAPOL: EAP Session-Id not available
+1795980148.298509: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.298518: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.298518: wlan8: Control interface command 'SIGNAL_POLL'
+1795980148.298518: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=44
+1795980148.398572: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=1436
+1795980148.398638: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=1436
+1795980148.398704: EAPOL: EAP Session-Id not available
+1795980148.398705: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398710: EAPOL: EAP Session-Id not available
+1795980148.398711: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398715: EAPOL: EAP Session-Id not available
+1795980148.398715: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398746: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.398746: wlan8: Control interface command 'DATA_TEST_CONFIG 1'
+1795980148.398747: wlan8: test data: Enabled
+1795980148.398747: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.398758: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.398758: wlan8: Control interface command 'DATA_TEST_TX 02:00:00:00:07:00 02:00:00:00:08:00 0'
+1795980148.398758: wlan8: test data: TX dst=02:00:00:00:07:00 src=02:00:00:00:08:00 tos=0x0
+1795980148.398759: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.398768: EAPOL: EAP Session-Id not available
+1795980148.398769: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398773: EAPOL: EAP Session-Id not available
+1795980148.398774: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398777: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.398777: wlan8: Control interface command 'DATA_TEST_TX ff:ff:ff:ff:ff:ff 02:00:00:00:08:00 0'
+1795980148.398778: wlan8: test data: TX dst=ff:ff:ff:ff:ff:ff src=02:00:00:00:08:00 tos=0x0
+1795980148.398778: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.398788: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.398788: wlan8: DATA-TEST-RX 02:00:00:00:08:00 02:00:00:00:07:00
+1795980148.398789: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=48
+1795980148.398789: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.398789: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.398789: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.398795: EAPOL: EAP Session-Id not available
+1795980148.398796: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398800: EAPOL: EAP Session-Id not available
+1795980148.398800: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.398806: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.398807: wlan8: DATA-TEST-RX ff:ff:ff:ff:ff:ff 02:00:00:00:07:00
+1795980148.398807: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=960 send_len=48
+1795980148.398807: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.398807: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.398808: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.398812: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.398813: wlan8: Control interface command 'DATA_TEST_CONFIG 0'
+1795980148.398813: wlan8: test data: Disabled
+1795980148.398813: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.744208: nl80211: Event message available
+1795980148.744208: nl80211: Drv Event 154 (NL80211_CMD_LINKS_REMOVED) received for wlan8
+1795980148.744209: wlan8: Event LINK_RECONFIG (71) received
+1795980148.744209: MLO link[0]: RSN: Set AP RSNE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980148.744209: wlan8: RSN: Clearing MLO link[1] AP RSNE
+1795980148.744209: RSN: Clearing MLO group keys for link[1]
+1795980148.744210: wlan8: CTRL-EVENT-LINK-RECONFIG valid_links=0x1
+1795980148.744210: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=1920 send_len=40
+1795980148.744210: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.744210: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=40
+1795980148.744211: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.808932: nl80211: Event message available
+1795980148.808932: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.998906: EAPOL: EAP Session-Id not available
+1795980148.998906: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=474
+1795980148.998911: EAPOL: EAP Session-Id not available
+1795980148.998911: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=960 send_len=474
+1795980148.998921: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.998921: wlan8: Control interface command 'DATA_TEST_CONFIG 1'
+1795980148.998921: wlan8: test data: Enabled
+1795980148.998922: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.998933: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.998933: wlan8: Control interface command 'DATA_TEST_TX 02:00:00:00:07:00 02:00:00:00:08:00 0'
+1795980148.998933: wlan8: test data: TX dst=02:00:00:00:07:00 src=02:00:00:00:08:00 tos=0x0
+1795980148.998933: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.998943: EAPOL: EAP Session-Id not available
+1795980148.998943: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.998948: EAPOL: EAP Session-Id not available
+1795980148.998948: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.998952: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.998952: wlan8: Control interface command 'DATA_TEST_TX ff:ff:ff:ff:ff:ff 02:00:00:00:08:00 0'
+1795980148.998952: wlan8: test data: TX dst=ff:ff:ff:ff:ff:ff src=02:00:00:00:08:00 tos=0x0
+1795980148.998952: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.998962: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.998963: wlan8: DATA-TEST-RX 02:00:00:00:08:00 02:00:00:00:07:00
+1795980148.998963: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=48
+1795980148.998963: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.998963: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.998964: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.998970: EAPOL: EAP Session-Id not available
+1795980148.998970: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.998974: EAPOL: EAP Session-Id not available
+1795980148.998975: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.998980: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.998980: wlan8: DATA-TEST-RX ff:ff:ff:ff:ff:ff 02:00:00:00:07:00
+1795980148.998981: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=960 send_len=48
+1795980148.998981: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.998981: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.998981: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.998986: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.998987: wlan8: Control interface command 'DATA_TEST_CONFIG 0'
+1795980148.998987: wlan8: test data: Disabled
+1795980148.998987: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.999013: nl80211: Event message available
+1795980148.999014: nl80211: Ignored event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980148.999014: nl80211: Event message available
+1795980148.999014: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan8
+1795980148.999014: wlan8: Event EAPOL_RX (23) received
+1795980148.999015: wlan8: RX EAPOL from 02:00:00:00:07:00 (encrypted=1)
+1795980148.999015: RX EAPOL - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2a ff af 9b cd f6 eb 54 93 cb 7a 83 71 c3 b0 6c 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980148.999015: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=1920 send_len=30
+1795980148.999015: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.999016: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=30
+1795980148.999016: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.999016: wlan8: IEEE 802.1X RX: version=2 type=3 length=199
+1795980148.999016: WPA: RX EAPOL-Key - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2a ff af 9b cd f6 eb 54 93 cb 7a 83 71 c3 b0 6c 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980148.999017: wlan8:   EAPOL-Key type=2
+1795980148.999017: wlan8:   key_info 0x1380 (ver=0 keyidx=0 rsvd=0 Group Ack MIC Secure Encr)
+1795980148.999017: wlan8:   key_length=0 key_data_length=104
+1795980148.999018:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 03
+1795980148.999018:   key_nonce - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.999018:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980148.999018:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.999019:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980148.999019:   key_mic - hexdump(len=16): 2a ff af 9b cd f6 eb 54 93 cb 7a 83 71 c3 b0 6c
+1795980148.999019: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980148.999019: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.999020: RSN: EAPOL-Key MIC - hexdump(len=16): 2a ff af 9b cd f6 eb 54 93 cb 7a 83 71 c3 b0 6c
+1795980148.999020: RSN: encrypted key data - hexdump(len=104): ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980148.999020: WPA: Decrypt Key Data using AES-UNWRAP (KEK length 16)
+1795980148.999020: WPA: decrypted EAPOL-Key key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980148.999021: wlan8: MLO RSN: RX message 1 of Group Key Handshake from 02:00:00:00:07:00 (ver=0)
+1795980148.999021: wlan8: State: COMPLETED -> GROUP_HANDSHAKE
+1795980148.999021: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.999021: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.999022: wlan8: freq[0]: 2412, flags=0x1
+1795980148.999022: P2P: Add operating class 81
+1795980148.999022: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.999022: P2P: Update channel list
+1795980148.999023: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.999023: P2P: cli_channels:
+1795980148.999023: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.999023: MLO RSN: msg 1/2 key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980148.999024: RSN: Link ID 0 - MLO GTK KDE in EAPOL-Key - hexdump(len=29): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980148.999024: RSN: Link ID 0 - MLO IGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8
+1795980148.999024: RSN: Link ID 0 - MLO BIGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e
+1795980148.999024: wlan8: RSN: MLO Link 0 IGTK keyid 4 pn 000000000000
+1795980148.999025: MLO link[0]: RSN: IGTK - hexdump(len=16): c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8
+1795980148.999025: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=4 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.999025: nl80211: NEW_KEY
+1795980148.999025: nl80211: KEY_DATA - hexdump(len=16): c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8
+1795980148.999026: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.999026:    broadcast key
+1795980148.999026: nl80211: Link ID 0
+1795980148.999026: wlan8: RSN: MLO Link 0 BIGTK keyid 6 pn 000000000000
+1795980148.999027: MLO link[0]: RSN: BIGTK - hexdump(len=16): e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e
+1795980148.999027: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=4 addr=0x55000034423c key_idx=6 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.999027: nl80211: NEW_KEY
+1795980148.999027: nl80211: KEY_DATA - hexdump(len=16): e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e
+1795980148.999028: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.999028:    broadcast key
+1795980148.999028: nl80211: Link ID 0
+1795980148.999029: MLO link[0]: RSN: received GTK in pairwise handshake - hexdump(len=23): 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980148.999029: MLO link[0]: RSN: Group Key - hexdump(len=16): 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980148.999029: wlan8: RSN: Installing GTK to the driver (link_id=0 keyidx=1 tx=0 len=16)
+1795980148.999029: MLO link[0]: RSN: RSC - hexdump(len=6): 00 00 00 00 00 00
+1795980148.999030: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=3 addr=0x55000034423c key_idx=1 set_tx=0 seq_len=6 key_len=16 key_flag=0x14 link_id=0
+1795980148.999030: nl80211: NEW_KEY
+1795980148.999030: nl80211: KEY_DATA - hexdump(len=16): 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980148.999030: nl80211: KEY_SEQ - hexdump(len=6): 00 00 00 00 00 00
+1795980148.999031:    broadcast key
+1795980148.999031: nl80211: Link ID 0
+1795980148.999031: wlan8: WPA: Sending EAPOL-Key 2/2
+1795980148.999031: WPA: Send EAPOL-Key frame to 02:00:00:00:07:00 ver=0 mic_len=16 key_mgmt=0x400000
+1795980148.999032: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980148.999032: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.999032: RSN: EAPOL-Key MIC - hexdump(len=16): 64 fa 84 e9 8c c0 9f 30 65 e3 7b a4 35 9c 2b de
+1795980148.999032: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980148.999033: WPA: Derived Key MIC - hexdump(len=16): 64 fa 84 e9 8c c0 9f 30 65 e3 7b a4 35 9c 2b de
+1795980148.999033: WPA: TX EAPOL-Key - hexdump(len=99): 01 03 00 5f 02 03 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 64 fa 84 e9 8c c0 9f 30 65 e3 7b a4 35 9c 2b de 00 00
+1795980148.999033: nl80211: Send over control port dest=02:00:00:00:07:00 proto=0x888e len=99 no_encrypt=0
+1795980148.999033: nl80211: tx_control_port cookie=0x3
+1795980148.999034: wlan8: MLO RSN: Group rekeying completed with 02:00:00:00:07:00 [GTK=CCMP]
+1795980148.999034: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=2880 send_len=67
+1795980148.999034: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.999034: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=67
+1795980148.999035: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.999035: wlan8: Cancelling authentication timeout
+1795980148.999035: wlan8: State: GROUP_HANDSHAKE -> COMPLETED
+1795980148.999035: wlan8: Determining shared radio frequencies (max len 1)
+1795980148.999036: wlan8: Shared frequencies (len=1): completed iteration
+1795980148.999036: wlan8: freq[0]: 2412, flags=0x1
+1795980148.999036: P2P: Add operating class 81
+1795980148.999036: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980148.999037: P2P: Update channel list
+1795980148.999037: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980148.999037: P2P: cli_channels:
+1795980148.999037: SSID not yet verified; try to verify using beacon protection
+1795980148.999038: nl80211: Received scan results (0 BSSes)
+1795980148.999038: wlan8: BSS: Start scan result update 4
+1795980148.999039: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980148.999040: nl80211: Event message available
+1795980148.999041: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan8
+1795980148.999041: nl80211: Control port TX status (ack=1), cookie=3
+1795980148.999041: wlan8: Event EAPOL_TX_STATUS (37) received
+1795980148.999061: EAPOL: EAP Session-Id not available
+1795980148.999062: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999066: EAPOL: EAP Session-Id not available
+1795980148.999066: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999076: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.999076: wlan8: Control interface command 'DATA_TEST_CONFIG 1'
+1795980148.999076: wlan8: test data: Enabled
+1795980148.999077: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.999088: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.999088: wlan8: Control interface command 'DATA_TEST_TX 02:00:00:00:07:00 02:00:00:00:08:00 0'
+1795980148.999088: wlan8: test data: TX dst=02:00:00:00:07:00 src=02:00:00:00:08:00 tos=0x0
+1795980148.999088: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.999098: EAPOL: EAP Session-Id not available
+1795980148.999098: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999103: EAPOL: EAP Session-Id not available
+1795980148.999103: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999107: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.999107: wlan8: Control interface command 'DATA_TEST_TX ff:ff:ff:ff:ff:ff 02:00:00:00:08:00 0'
+1795980148.999107: wlan8: test data: TX dst=ff:ff:ff:ff:ff:ff src=02:00:00:00:08:00 tos=0x0
+1795980148.999108: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980148.999118: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.999118: wlan8: DATA-TEST-RX 02:00:00:00:08:00 02:00:00:00:07:00
+1795980148.999118: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=48
+1795980148.999118: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.999119: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.999119: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.999125: EAPOL: EAP Session-Id not available
+1795980148.999125: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999129: EAPOL: EAP Session-Id not available
+1795980148.999130: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980148.999135: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980148.999136: wlan8: DATA-TEST-RX ff:ff:ff:ff:ff:ff 02:00:00:00:07:00
+1795980148.999136: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=960 send_len=48
+1795980148.999136: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980148.999136: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980148.999137: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980148.999141: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980148.999142: wlan8: Control interface command 'DATA_TEST_CONFIG 0'
+1795980148.999142: wlan8: test data: Disabled
+1795980148.999142: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980149.288208: RTM_NEWLINK: ifi_index=3 ifname=wlan0 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980149.499109: nl80211: Event message available
+1795980149.499109: nl80211: Ignored event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980149.499109: nl80211: Event message available
+1795980149.499109: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan8
+1795980149.499110: wlan8: Event EAPOL_RX (23) received
+1795980149.499110: wlan8: RX EAPOL from 02:00:00:00:07:00 (encrypted=1)
+1795980149.499110: RX EAPOL - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f8 23 28 be 85 82 8e 66 b7 81 5f 1e 65 72 95 8e 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980149.499110: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=1920 send_len=30
+1795980149.499111: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980149.499111: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=30
+1795980149.499111: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980149.499111: wlan8: IEEE 802.1X RX: version=2 type=3 length=199
+1795980149.499112: WPA: RX EAPOL-Key - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f8 23 28 be 85 82 8e 66 b7 81 5f 1e 65 72 95 8e 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980149.499112: wlan8:   EAPOL-Key type=2
+1795980149.499112: wlan8:   key_info 0x1380 (ver=0 keyidx=0 rsvd=0 Group Ack MIC Secure Encr)
+1795980149.499112: wlan8:   key_length=0 key_data_length=104
+1795980149.499113:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 04
+1795980149.499113:   key_nonce - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980149.499113:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980149.499114:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980149.499114:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980149.499114:   key_mic - hexdump(len=16): f8 23 28 be 85 82 8e 66 b7 81 5f 1e 65 72 95 8e
+1795980149.499114: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980149.499115: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980149.499115: RSN: EAPOL-Key MIC - hexdump(len=16): f8 23 28 be 85 82 8e 66 b7 81 5f 1e 65 72 95 8e
+1795980149.499115: RSN: encrypted key data - hexdump(len=104): ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980149.499115: WPA: Decrypt Key Data using AES-UNWRAP (KEK length 16)
+1795980149.499116: WPA: decrypted EAPOL-Key key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980149.499116: wlan8: MLO RSN: RX message 1 of Group Key Handshake from 02:00:00:00:07:00 (ver=0)
+1795980149.499116: wlan8: State: COMPLETED -> GROUP_HANDSHAKE
+1795980149.499116: wlan8: Determining shared radio frequencies (max len 1)
+1795980149.499117: wlan8: Shared frequencies (len=1): completed iteration
+1795980149.499117: wlan8: freq[0]: 2412, flags=0x1
+1795980149.499117: P2P: Add operating class 81
+1795980149.499117: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980149.499118: P2P: Update channel list
+1795980149.499118: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980149.499118: P2P: cli_channels:
+1795980149.499118: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980149.499119: MLO RSN: msg 1/2 key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980149.499119: RSN: Link ID 0 - MLO GTK KDE in EAPOL-Key - hexdump(len=29): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980149.499119: RSN: Link ID 0 - MLO IGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8
+1795980149.499119: RSN: Link ID 0 - MLO BIGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e
+1795980149.499120: wlan8: RSN: Not reinstalling already in-use IGTK to the driver (link_id=0 keyidx=4)
+1795980149.499120: wlan8: RSN: Not reinstalling already in-use BIGTK to the driver (link_id=0 keyidx=6)
+1795980149.499120: MLO link[0]: RSN: received GTK in pairwise handshake - hexdump(len=23): 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980149.499120: wlan8: RSN: Not reinstalling already in-use GTK to the driver (link_id=0 keyidx=1 tx=0 len=16)
+1795980149.499121: wlan8: WPA: Sending EAPOL-Key 2/2
+1795980149.499121: WPA: Send EAPOL-Key frame to 02:00:00:00:07:00 ver=0 mic_len=16 key_mgmt=0x400000
+1795980149.499121: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980149.499121: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980149.499122: RSN: EAPOL-Key MIC - hexdump(len=16): bb 7c 1c 2f b4 e5 2c c5 e8 e6 31 92 82 61 c4 8f
+1795980149.499122: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980149.499122: WPA: Derived Key MIC - hexdump(len=16): bb 7c 1c 2f b4 e5 2c c5 e8 e6 31 92 82 61 c4 8f
+1795980149.499122: WPA: TX EAPOL-Key - hexdump(len=99): 01 03 00 5f 02 03 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bb 7c 1c 2f b4 e5 2c c5 e8 e6 31 92 82 61 c4 8f 00 00
+1795980149.499123: nl80211: Send over control port dest=02:00:00:00:07:00 proto=0x888e len=99 no_encrypt=0
+1795980149.499123: nl80211: tx_control_port cookie=0x4
+1795980149.499123: wlan8: MLO RSN: Group rekeying completed with 02:00:00:00:07:00 [GTK=CCMP]
+1795980149.499123: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=2880 send_len=67
+1795980149.499124: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980149.499124: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=67
+1795980149.499124: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980149.499125: wlan8: Cancelling authentication timeout
+1795980149.499125: wlan8: State: GROUP_HANDSHAKE -> COMPLETED
+1795980149.499125: wlan8: Determining shared radio frequencies (max len 1)
+1795980149.499125: wlan8: Shared frequencies (len=1): completed iteration
+1795980149.499126: wlan8: freq[0]: 2412, flags=0x1
+1795980149.499126: P2P: Add operating class 81
+1795980149.499126: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980149.499126: P2P: Update channel list
+1795980149.499127: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980149.499127: P2P: cli_channels:
+1795980149.499127: SSID not yet verified; try to verify using beacon protection
+1795980149.499127: nl80211: Received scan results (0 BSSes)
+1795980149.499128: wlan8: BSS: Start scan result update 5
+1795980149.499128: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980149.499130: nl80211: Event message available
+1795980149.499130: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan8
+1795980149.499130: nl80211: Control port TX status (ack=1), cookie=4
+1795980149.499131: wlan8: Event EAPOL_TX_STATUS (37) received
+1795980149.999218: EAPOL: EAP Session-Id not available
+1795980149.999219: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=1920 send_len=474
+1795980149.999223: EAPOL: EAP Session-Id not available
+1795980149.999224: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=1920 send_len=474
+1795980149.999236: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980149.999236: wlan8: Control interface command 'DATA_TEST_CONFIG 1'
+1795980149.999236: wlan8: test data: Enabled
+1795980149.999236: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980149.999247: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980149.999248: wlan8: Control interface command 'DATA_TEST_TX 02:00:00:00:07:00 02:00:00:00:08:00 0'
+1795980149.999248: wlan8: test data: TX dst=02:00:00:00:07:00 src=02:00:00:00:08:00 tos=0x0
+1795980149.999248: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980149.999258: EAPOL: EAP Session-Id not available
+1795980149.999258: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980149.999263: EAPOL: EAP Session-Id not available
+1795980149.999263: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980149.999267: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980149.999267: wlan8: Control interface command 'DATA_TEST_TX ff:ff:ff:ff:ff:ff 02:00:00:00:08:00 0'
+1795980149.999267: wlan8: test data: TX dst=ff:ff:ff:ff:ff:ff src=02:00:00:00:08:00 tos=0x0
+1795980149.999267: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980149.999277: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980149.999278: wlan8: DATA-TEST-RX 02:00:00:00:08:00 02:00:00:00:07:00
+1795980149.999278: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=0 send_len=48
+1795980149.999278: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980149.999278: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980149.999279: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980149.999285: EAPOL: EAP Session-Id not available
+1795980149.999285: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980149.999289: EAPOL: EAP Session-Id not available
+1795980149.999290: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=474
+1795980149.999295: l2_packet_receive: src=02:00:00:00:07:00 len=1500
+1795980149.999296: wlan8: DATA-TEST-RX ff:ff:ff:ff:ff:ff 02:00:00:00:07:00
+1795980149.999296: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=960 send_len=48
+1795980149.999296: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980149.999296: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=48
+1795980149.999297: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980149.999301: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980149.999302: wlan8: Control interface command 'DATA_TEST_CONFIG 0'
+1795980149.999302: wlan8: test data: Disabled
+1795980149.999302: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980150.214920: EAPOL: startWhen --> 0
+1795980150.214920: EAPOL: disable timer tick
+1795980150.499180: nl80211: Event message available
+1795980150.499181: nl80211: Ignored event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980150.499181: nl80211: Event message available
+1795980150.499181: nl80211: BSS Event 129 (NL80211_CMD_CONTROL_PORT_FRAME) received for wlan8
+1795980150.499181: wlan8: Event EAPOL_RX (23) received
+1795980150.499182: wlan8: RX EAPOL from 02:00:00:00:07:00 (encrypted=1)
+1795980150.499182: RX EAPOL - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 d5 bf 68 de 20 b1 22 57 5b d5 75 cf 7b 12 b2 c2 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980150.499182: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=1920 send_len=30
+1795980150.499182: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.499183: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=0 send_len=30
+1795980150.499183: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.499183: wlan8: IEEE 802.1X RX: version=2 type=3 length=199
+1795980150.499183: WPA: RX EAPOL-Key - hexdump(len=203): 02 03 00 c7 02 13 80 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 d5 bf 68 de 20 b1 22 57 5b d5 75 cf 7b 12 b2 c2 00 68 ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980150.499184: wlan8:   EAPOL-Key type=2
+1795980150.499184: wlan8:   key_info 0x1380 (ver=0 keyidx=0 rsvd=0 Group Ack MIC Secure Encr)
+1795980150.499184: wlan8:   key_length=0 key_data_length=104
+1795980150.499184:   replay_counter - hexdump(len=8): 00 00 00 00 00 00 00 05
+1795980150.499185:   key_nonce - hexdump(len=32): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980150.499185:   key_iv - hexdump(len=16): 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+1795980150.499185:   key_rsc - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980150.499185:   key_id (reserved) - hexdump(len=8): 00 00 00 00 00 00 00 00
+1795980150.499186:   key_mic - hexdump(len=16): d5 bf 68 de 20 b1 22 57 5b d5 75 cf 7b 12 b2 c2
+1795980150.499186: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980150.499186: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980150.499186: RSN: EAPOL-Key MIC - hexdump(len=16): d5 bf 68 de 20 b1 22 57 5b d5 75 cf 7b 12 b2 c2
+1795980150.499187: RSN: encrypted key data - hexdump(len=104): ab 3b d8 21 97 8f bc ca 4b 45 c4 bd 70 9f e0 c7 7a e0 22 78 fd f1 68 60 df a7 ee 00 7a 02 18 de 28 e8 76 5e 5b 65 1e a1 b6 ff 77 0d 9a bc e3 b2 90 18 9a b4 04 b5 12 1c 55 0d f6 16 63 65 98 f6 08 11 c3 5f 84 c0 ec 74 f5 18 88 e8 62 52 4d 4b d3 18 93 ff 7c 0f c7 a2 fd 97 cd 1e 0a 51 dd 20 b0 f9 77 c9 e9 1f a5 36
+1795980150.499187: WPA: Decrypt Key Data using AES-UNWRAP (KEK length 16)
+1795980150.499187: WPA: decrypted EAPOL-Key key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980150.499187: wlan8: MLO RSN: RX message 1 of Group Key Handshake from 02:00:00:00:07:00 (ver=0)
+1795980150.499188: wlan8: State: COMPLETED -> GROUP_HANDSHAKE
+1795980150.499188: wlan8: Determining shared radio frequencies (max len 1)
+1795980150.499188: wlan8: Shared frequencies (len=1): completed iteration
+1795980150.499189: wlan8: freq[0]: 2412, flags=0x1
+1795980150.499189: P2P: Add operating class 81
+1795980150.499189: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980150.499189: P2P: Update channel list
+1795980150.499190: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980150.499190: P2P: cli_channels:
+1795980150.499190: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980150.499190: MLO RSN: msg 1/2 key data - hexdump(len=96): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8 dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e dd 00 00 00 00
+1795980150.499191: RSN: Link ID 0 - MLO GTK KDE in EAPOL-Key - hexdump(len=29): dd 1b 00 0f ac 10 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980150.499191: RSN: Link ID 0 - MLO IGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 11 04 00 00 00 00 00 00 00 00 c9 7e 8c de 27 30 60 3b 27 08 eb 67 33 a0 ce a8
+1795980150.499191: RSN: Link ID 0 - MLO BIGTK KDE in EAPOL-Key - hexdump(len=31): dd 1d 00 0f ac 12 06 00 00 00 00 00 00 00 00 e5 8d c8 fb 8d d5 41 dc d1 d3 41 4d 93 3f 20 9e
+1795980150.499191: wlan8: RSN: Not reinstalling already in-use IGTK to the driver (link_id=0 keyidx=4)
+1795980150.499192: wlan8: RSN: Not reinstalling already in-use BIGTK to the driver (link_id=0 keyidx=6)
+1795980150.499192: MLO link[0]: RSN: received GTK in pairwise handshake - hexdump(len=23): 01 00 00 00 00 00 00 41 47 42 b6 3d 6f 79 27 5b bd 36 19 f0 fe 46 7b
+1795980150.499192: wlan8: RSN: Not reinstalling already in-use GTK to the driver (link_id=0 keyidx=1 tx=0 len=16)
+1795980150.499192: wlan8: WPA: Sending EAPOL-Key 2/2
+1795980150.499193: WPA: Send EAPOL-Key frame to 02:00:00:00:07:00 ver=0 mic_len=16 key_mgmt=0x400000
+1795980150.499193: RSN: EAPOL-Key MIC using HMAC-SHA256 (AKM-defined - OWE)
+1795980150.499193: RSN: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980150.499193: RSN: EAPOL-Key MIC - hexdump(len=16): 90 98 36 1e 13 4a ec c0 cb b0 4f f0 f0 c5 c0 20
+1795980150.499194: WPA: KCK - hexdump(len=16): 90 96 b5 a1 b6 55 29 77 c0 27 6b df 8d 2c 03 c0
+1795980150.499194: WPA: Derived Key MIC - hexdump(len=16): 90 98 36 1e 13 4a ec c0 cb b0 4f f0 f0 c5 c0 20
+1795980150.499194: WPA: TX EAPOL-Key - hexdump(len=99): 01 03 00 5f 02 03 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 90 98 36 1e 13 4a ec c0 cb b0 4f f0 f0 c5 c0 20 00 00
+1795980150.499194: nl80211: Send over control port dest=02:00:00:00:07:00 proto=0x888e len=99 no_encrypt=0
+1795980150.499195: nl80211: tx_control_port cookie=0x5
+1795980150.499195: wlan8: MLO RSN: Group rekeying completed with 02:00:00:00:07:00 [GTK=CCMP]
+1795980150.499195: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=2880 send_len=67
+1795980150.499195: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.499196: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=960 send_len=67
+1795980150.499196: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.499196: wlan8: Cancelling authentication timeout
+1795980150.499196: wlan8: State: GROUP_HANDSHAKE -> COMPLETED
+1795980150.499197: wlan8: Determining shared radio frequencies (max len 1)
+1795980150.499197: wlan8: Shared frequencies (len=1): completed iteration
+1795980150.499197: wlan8: freq[0]: 2412, flags=0x1
+1795980150.499197: P2P: Add operating class 81
+1795980150.499198: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980150.499198: P2P: Update channel list
+1795980150.499198: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980150.499199: P2P: cli_channels:
+1795980150.499199: SSID not yet verified; try to verify using beacon protection
+1795980150.499199: nl80211: Received scan results (0 BSSes)
+1795980150.499200: wlan8: BSS: Start scan result update 6
+1795980150.499200: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980150.499202: nl80211: Event message available
+1795980150.499202: nl80211: Drv Event 139 (NL80211_CMD_CONTROL_PORT_FRAME_TX_STATUS) received for wlan8
+1795980150.499202: nl80211: Control port TX status (ack=1), cookie=5
+1795980150.499202: wlan8: Event EAPOL_TX_STATUS (37) received
+1795980150.997031: RTM_NEWLINK: ifi_index=13 ifname=wlan8 wext ifi_family=0 ifi_flags=0x1043 ([UP][RUNNING])
+1795980150.997031: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980150.997032: nl80211: Event message available
+1795980150.997032: nl80211: Drv Event 20 (NL80211_CMD_DEL_STATION) received for wlan8
+1795980150.997033: nl80211: Delete station 02:00:00:00:07:00
+1795980150.997034: nl80211: Event message available
+1795980150.997035: nl80211: Drv Event 39 (NL80211_CMD_DEAUTHENTICATE) received for wlan8
+1795980150.997035: nl80211: MLME event 39 (NL80211_CMD_DEAUTHENTICATE) on wlan8(02:00:00:00:08:00) A1=02:00:00:00:07:00 A2=02:00:00:00:08:00 on link_id=-1
+1795980150.997035: nl80211: MLME event frame - hexdump(len=26): c0 00 00 00 02 00 00 00 07 00 02 00 00 00 08 00 02 00 00 00 07 00 00 00 04 00
+1795980150.997035: nl80211: Deauthenticate event
+1795980150.997036: wlan8: Event DEAUTH (11) received
+1795980150.997036: wlan8: Deauthentication notification
+1795980150.997036: wlan8:  * reason 4 (DISASSOC_DUE_TO_INACTIVITY) locally_generated=1
+1795980150.997036: wlan8:  * address 02:00:00:00:07:00
+1795980150.997037: Deauthentication frame IE(s) - hexdump(len=0): [NULL]
+1795980150.997037: wlan8: CTRL-EVENT-DISCONNECTED bssid=02:00:00:00:07:00 reason=4 locally_generated=1
+1795980150.997037: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=3840 send_len=76
+1795980150.997037: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.997038: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=1920 send_len=76
+1795980150.997038: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.997038: wlan8: Auto connect enabled: try to reconnect (wps=0/0 wpa_state=9)
+1795980150.997038: wlan8: Setting scan request: 0.100000 sec
+1795980150.997039: wlan8: Added BSSID 02:00:00:00:07:00 into ignore list, ignoring for 10 seconds
+1795980150.997040: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=4800 send_len=71
+1795980150.997040: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.997040: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=2880 send_len=71
+1795980150.997040: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.997041: wlan8: Consecutive connection failures: 1 --> request scan in 100 ms
+1795980150.997041: wlan8: Ignore new scan request for 0.100000 sec since an earlier request is scheduled to trigger sooner
+1795980150.997041: RSN: Clear current PMKSA entry selection
+1795980150.997042: TDLS: Remove peers on disassociation
+1795980150.997042: wlan8: WPA: Clear old PMK and PTK
+1795980150.997042: Flush PTKSA cache entry for 02:00:00:00:07:00
+1795980150.997042: Disconnect event of DFS AP
+1795980150.997043: nl80211: Data frame filter flags=0x0
+1795980150.997043: wlan8: State: COMPLETED -> DISCONNECTED
+1795980150.997043: nl80211: Set wlan8 operstate 1->0 (DORMANT)
+1795980150.997044: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980150.997044: WMM AC: WMM AC is disabled
+1795980150.997044: wlan8: Determining shared radio frequencies (max len 1)
+1795980150.997045: wlan8: Failed to get MLO link info
+1795980150.997045: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=5760 send_len=27
+1795980150.997045: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.997045: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=3840 send_len=27
+1795980150.997046: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.997046: wlan8: Shared frequencies (len=0): completed iteration
+1795980150.997046: P2P: Add operating class 81
+1795980150.997046: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980150.997047: P2P: Update channel list
+1795980150.997047: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980150.997047: P2P: cli_channels:
+1795980150.997047: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980150.997048: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980150.997048: EAPOL: External notification - portEnabled=0
+1795980150.997048: EAPOL: SUPP_PAE entering state DISCONNECTED
+1795980150.997049: EAPOL: Supplicant port status: Unauthorized
+1795980150.997049: nl80211: Skip set_supp_port(unauthorized) while not associated
+1795980150.997049: EAPOL: SUPP_BE entering state INITIALIZE
+1795980150.997049: EAPOL: External notification - portValid=0
+1795980150.997050: EAPOL: External notification - EAP success=0
+1795980150.997050: wlan8: Disconnect event - remove keys
+1795980150.997050: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=0 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997050: nl80211: DEL_KEY
+1795980150.997051:    broadcast key
+1795980150.997051: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=1 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997051: nl80211: DEL_KEY
+1795980150.997051:    broadcast key
+1795980150.997052: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=2 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997052: nl80211: DEL_KEY
+1795980150.997052:    broadcast key
+1795980150.997052: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=3 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997053: nl80211: DEL_KEY
+1795980150.997053:    broadcast key
+1795980150.997053: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=4 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997053: nl80211: DEL_KEY
+1795980150.997054:    broadcast key
+1795980150.997054: wpa_driver_nl80211_set_key: ifindex=13 (wlan8) alg=0 addr=(nil) key_idx=5 set_tx=0 seq_len=0 key_len=0 key_flag=0x10 link_id=-1
+1795980150.997054: nl80211: DEL_KEY
+1795980150.997055:    broadcast key
+1795980150.997055: wlan8: BSS: Remove id 0 BSSID 02:00:00:d2:f8:2b SSID 'mld_ap_owe_two_link' due to Connection to AP lost
+1795980150.997055: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=6720 send_len=42
+1795980150.997055: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980150.997056: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=4800 send_len=42
+1795980150.997056: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980150.997057: nl80211: Event message available
+1795980150.997057: nl80211: Drv Event 48 (NL80211_CMD_DISCONNECT) received for wlan8
+1795980150.997057: nl80211: Ignore disconnect event when using userspace SME
+1795980150.997059: nl80211: Event message available
+1795980150.997059: nl80211: Ignored event 20 (NL80211_CMD_DEL_STATION) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980151.049209: RTM_NEWLINK: ifi_index=12 ifname=wlan7 operstate=2 linkmode=0 ifi_family=0 ifi_flags=0x1002 ()
+1795980151.049210: nl80211: Event message available
+1795980151.049210: nl80211: Ignored event 60 (NL80211_CMD_FRAME_TX_STATUS) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980151.049212: nl80211: Event message available
+1795980151.049212: nl80211: Ignored event 6 (NL80211_CMD_SET_INTERFACE) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980151.049230: nl80211: Event message available
+1795980151.049230: nl80211: Ignored event 36 (NL80211_CMD_REG_CHANGE) for foreign interface (ifindex -1 wdev 0x0 wiphy 0)
+1795980151.097090: wlan8: State: DISCONNECTED -> SCANNING
+1795980151.097090: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.097090: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.097090: P2P: Add operating class 81
+1795980151.097091: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.097091: P2P: Update channel list
+1795980151.097091: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.097091: P2P: cli_channels:
+1795980151.097092: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.097092: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.097092: OWE: Look for transition mode AP. ssid=mld_ap_owe_two_link
+1795980151.097093: wlan8: Starting AP scan for wildcard SSID
+1795980151.097093: WPS: Building WPS IE for Probe Request
+1795980151.097093: WPS:  * Version (hardcoded 0x10)
+1795980151.097093: WPS:  * Request Type
+1795980151.097094: WPS:  * Config Methods (3148)
+1795980151.097094: WPS:  * UUID-E
+1795980151.097094: WPS:  * Primary Device Type
+1795980151.097094: WPS:  * RF Bands (3)
+1795980151.097095: WPS:  * Association State
+1795980151.097095: WPS:  * Configuration Error (0)
+1795980151.097095: WPS:  * Device Password ID (0)
+1795980151.097095: WPS:  * Manufacturer
+1795980151.097096: WPS:  * Model Name
+1795980151.097096: WPS:  * Model Number
+1795980151.097096: WPS:  * Device Name
+1795980151.097096: WPS:  * Version2 (0x20)
+1795980151.097097: P2P: * P2P IE header
+1795980151.097097: P2P: * Capability dev=25 group=00
+1795980151.097097: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1795980151.097098: wlan8: Add radio work 'scan'@0x55000055f8e0
+1795980151.097098: wlan8: First radio work item in the queue - schedule start immediately
+1795980151.097100: wlan8: Starting radio work 'scan'@0x55000055f8e0 after 0.000003 second wait
+1795980151.097100: wlan8: nl80211: scan request
+1795980151.097101: nl80211: Scan SSID 
+1795980151.097101: nl80211: Scan co-located APs on 6 GHz
+1795980151.097101: nl80211: Scan extra IEs - hexdump(len=150): 7f 0b 04 00 4a 02 01 40 40 c0 01 01 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 48 10 47 00 10 75 a9 ac 25 80 84 59 95 9e 1a dd 9a 73 95 af 8f 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 72 00 dd 07 50 6f 9a 16 03 01 03
+1795980151.097101: nl80211: Scan frequency 2412 MHz
+1795980151.097102: nl80211: Scan frequency 2437 MHz
+1795980151.097102: Scan requested (ret=0) - scan timeout 30 seconds
+1795980151.097104: nl80211: Event message available
+1795980151.097104: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan8
+1795980151.097104: wlan8: nl80211: Scan trigger
+1795980151.097105: wlan8: Event SCAN_STARTED (47) received
+1795980151.097105: wlan8: Own scan request started a scan in 0.000003 seconds
+1795980151.097105: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=7680 send_len=24
+1795980151.097106: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.097106: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=5760 send_len=24
+1795980151.097106: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.168208: RTM_NEWLINK: ifi_index=13 ifname=wlan8 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980151.168209: nl80211: Event message available
+1795980151.168209: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan8
+1795980151.168209: wlan8: nl80211: New scan results available
+1795980151.168210: nl80211: Scan probed for SSID ''
+1795980151.168210: nl80211: Scan included frequencies: 2412 2437
+1795980151.168210: wlan8: Event SCAN_RESULTS (3) received
+1795980151.168211: wlan8: Scan completed in 0.071105 seconds
+1795980151.168211: nl80211: Received scan results (1 BSSes)
+1795980151.168212: wlan8: BSS: Start scan result update 7
+1795980151.168212: BSS: last_scan_res_used=1/32
+1795980151.168213: wlan8: New scan results available (own=1 ext=0)
+1795980151.168213: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=8640 send_len=24
+1795980151.168213: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.168213: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=6720 send_len=24
+1795980151.168214: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.168214: wlan8: Radio work 'scan'@0x55000055f8e0 done in 0.071113 seconds
+1795980151.168214: wlan8: radio_work_free('scan'@0x55000055f8e0): num_active_works --> 0
+1795980151.168215: wlan8: Selecting BSS from priority group 0
+1795980151.168215: wlan8: 0: 02:00:00:4b:e6:a1 ssid='mld_ap_owe_two_link' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-50 freq=2437 
+1795980151.168215: wlan8:    selected based on RSN IE
+1795980151.168216: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980151.168216: wlan8:    selected BSS 02:00:00:4b:e6:a1 ssid='mld_ap_owe_two_link'
+1795980151.168216: wlan8: Considering connect request: reassociate: 0  selected: 02:00:00:4b:e6:a1  bssid: 00:00:00:00:00:00  pending: 00:00:00:00:00:00  wpa_state: SCANNING  ssid=0x550000560590  current_ssid=(nil)
+1795980151.168217: wlan8: MLD: key_mgmt=0x400000
+1795980151.168217: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980151.168217: wlan8: MLD: Doing an ML probe for missing links 0x0001
+1795980151.168217: MLD: ML probe: With direct SSID
+1795980151.168218: wlan8: Setting scan request: 0.000000 sec
+1795980151.168219: specific SSID - hexdump_ascii(len=19):
+     6d 6c 64 5f 61 70 5f 6f 77 65 5f 74 77 6f 5f 6c   mld_ap_owe_two_l
+     69 6e 6b                                          ink             
+1795980151.168219: Use specific SSIDs from SCAN command
+1795980151.168219: MLD: ML probe targeted at MLD ID 0
+1795980151.168219: MLD: Probing links 0x0001
+1795980151.168220: MLD: Scan including only ML element
+1795980151.168220: wlan8: Limit manual scan to specified channels
+1795980151.168220: Scanning for ML probe request
+1795980151.168220: wlan8: Add radio work 'scan'@0x55000055f8e0
+1795980151.168221: wlan8: First radio work item in the queue - schedule start immediately
+1795980151.168222: wlan8: Starting radio work 'scan'@0x55000055f8e0 after 0.000002 second wait
+1795980151.168223: wlan8: nl80211: scan request
+1795980151.168223: nl80211: Scan SSID mld_ap_owe_two_link
+1795980151.168223: nl80211: Scan co-located APs on 6 GHz
+1795980151.168223: nl80211: Scan extra IEs - hexdump(len=11): ff 09 6b 11 00 02 00 00 02 10 00
+1795980151.168224: nl80211: Scan frequency 2437 MHz
+1795980151.168224: nl80211: Scan for a specific BSSID: 02:00:00:4b:e6:a1
+1795980151.168224: Scan requested (ret=0) - scan timeout 30 seconds
+1795980151.168226: nl80211: Event message available
+1795980151.168226: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan8
+1795980151.168227: wlan8: nl80211: Scan trigger
+1795980151.168227: wlan8: Event SCAN_STARTED (47) received
+1795980151.168227: wlan8: Own scan request started a scan in 0.000003 seconds
+1795980151.168228: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=9600 send_len=24
+1795980151.168228: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.168228: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=7680 send_len=24
+1795980151.168228: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208208: RTM_NEWLINK: ifi_index=13 ifname=wlan8 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980151.208209: nl80211: Event message available
+1795980151.208209: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan8
+1795980151.208209: wlan8: nl80211: New scan results available
+1795980151.208210: nl80211: Scan probed for SSID 'mld_ap_owe_two_link'
+1795980151.208210: nl80211: Scan included frequencies: 2437
+1795980151.208210: wlan8: Event SCAN_RESULTS (3) received
+1795980151.208211: wlan8: Scan completed in 0.039983 seconds
+1795980151.208211: nl80211: Received scan results (1 BSSes)
+1795980151.208212: wlan8: BSS: Start scan result update 8
+1795980151.208212: BSS: last_scan_res_used=1/32
+1795980151.208213: wlan8: New scan results available (own=1 ext=0)
+1795980151.208213: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=10560 send_len=24
+1795980151.208213: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208213: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=8640 send_len=24
+1795980151.208214: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208214: wlan8: Request association with 02:00:00:4b:e6:a1 after ML probe
+1795980151.208214: wlan8: Re-association to the same ESS
+1795980151.208214: TDLS: TDLS is allowed in the target BSS
+1795980151.208215: TDLS: TDLS channel switch allowed in the target BSS
+1795980151.208215: wlan8: Abort an ongoing scan
+1795980151.208215: nl80211: Abort scan
+1795980151.208215: nl80211: Abort scan failed: ret=-2 (No such file or directory)
+1795980151.208216: wlan8: Add radio work 'sme-connect'@0x550000568e20
+1795980151.208216: wlan8: Radio work 'scan'@0x55000055f8e0 done in 0.039994 seconds
+1795980151.208217: wlan8: radio_work_free('scan'@0x55000055f8e0): num_active_works --> 0
+1795980151.208218: wlan8: Starting radio work 'sme-connect'@0x550000568e20 after 0.000002 second wait
+1795980151.208218: wlan8: WPA: clearing own WPA/RSN IE
+1795980151.208219: wlan8: RSN: clearing own RSNXE
+1795980151.208219: wlan8: MLD: key_mgmt=0x400000
+1795980151.208219: MLD: In authentication
+1795980151.208220: MLD: valid_links=2, band_pref=0, bssid_pref=00:00:00:00:00:00
+1795980151.208220: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980151.208220: wlan8: Automatic auth_alg selection: 0x1
+1795980151.208220: RSN: PMKSA cache search - network_ctx=(nil) try_opportunistic=0 akmp=0x0
+1795980151.208221: RSN: Search for BSSID 02:00:00:00:07:00
+1795980151.208221: RSN: PMKSA cache entry found - PMKID - hexdump(len=16): de ec b3 18 21 f9 db 07 5f ea 76 0f 72 ab f8 e0
+1795980151.208221: RSN: Trying to use cached PMKSA
+1795980151.208221: wlan8: RSN: using IEEE 802.11i/D9.0
+1795980151.208222: wlan8: WPA: Selected cipher suites: group 16 pairwise 16 key_mgmt 4194304 proto 2
+1795980151.208222: wlan8: WPA: Selected mgmt group cipher 32
+1795980151.208222: wlan8: WPA: clearing AP WPA IE
+1795980151.208223: WPA: set AP RSN IE - hexdump(len=22): 30 14 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00
+1795980151.208223: wlan8: WPA: clearing AP RSNXE
+1795980151.208223: wlan8: RSN: Clearing AP RSNE Override element
+1795980151.208223: wlan8: RSN: Clearing AP RSNE Override 2 element
+1795980151.208224: wlan8: RSN: Clearing AP RSNXE Override element
+1795980151.208224: wlan8: RSN: Clearing AP Security Profile element
+1795980151.208224: wlan8: WPA: AP group 0x10 network profile group 0x18; available group 0x10
+1795980151.208224: wlan8: WPA: using GTK CCMP
+1795980151.208225: wlan8: WPA: AP pairwise 0x10 network profile pairwise 0x18; available pairwise 0x10
+1795980151.208225: wlan8: WPA: using PTK CCMP
+1795980151.208225: wlan8: WPA: AP key_mgmt 0x400000 network profile key_mgmt 0x400000; available key_mgmt 0x400000
+1795980151.208225: wlan8: RSN: using KEY_MGMT OWE
+1795980151.208226: wlan8: WPA: AP mgmt_group_cipher 0x20 network profile mgmt_group_cipher 0x0; available mgmt_group_cipher 0x20
+1795980151.208226: wlan8: WPA: using MGMT group cipher AES-128-CMAC
+1795980151.208226: WPA: Set own WPA IE default - hexdump(len=44): 30 2a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 12 cc 00 01 00 de ec b3 18 21 f9 db 07 5f ea 76 0f 72 ab f8 e0 00 0f ac 06
+1795980151.208226: RSN: Set own RSNXE default - hexdump(len=0):
+1795980151.208227: wlan8: SME: Selected AP supports MFP: require MFP
+1795980151.208227: RRM: Determining whether RRM can be used - device support: 0x10
+1795980151.208227: RRM: No RRM in network
+1795980151.208227: IEEE 802.11 element parse ignored unknown element (id=201 elen=20)
+1795980151.208228: Added supported operating classes IE - hexdump(len=25): 3b 17 51 51 52 53 54 73 74 75 76 77 78 79 7a 7b 7c 7d 7e 7f 80 81 00 82 80
+1795980151.208228: EAPOL: External notification - EAP success=0
+1795980151.208228: EAPOL: External notification - EAP fail=0
+1795980151.208228: EAPOL: External notification - portControl=Auto
+1795980151.208229: wlan8: Cancelling scan request
+1795980151.208229: wlan8: SME: Trying to authenticate with 02:00:00:4b:e6:a1 (SSID='mld_ap_owe_two_link' freq=2437 MHz)
+1795980151.208229: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=11520 send_len=93
+1795980151.208229: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208230: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=9600 send_len=93
+1795980151.208230: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208230: EAPOL: External notification - portValid=0
+1795980151.208230: wlan8: State: SCANNING -> AUTHENTICATING
+1795980151.208231: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.208231: wlan8: Failed to get MLO link info
+1795980151.208231: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=12480 send_len=27
+1795980151.208231: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208232: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=10560 send_len=27
+1795980151.208232: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208232: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.208232: P2P: Add operating class 81
+1795980151.208233: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.208233: P2P: Update channel list
+1795980151.208233: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.208234: P2P: cli_channels:
+1795980151.208234: NAN: state change notif: n_active=1, p2p_in_progress=0
+1795980151.208234: NAN: Configuring NAN DE: n=(1, 3), suspend=300, cycle=500
+1795980151.208235: nl80211: Data frame filter flags=0x4
+1795980151.208235: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.208235: wlan8: Failed to get MLO link info
+1795980151.208235: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=13440 send_len=27
+1795980151.208236: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208236: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=11520 send_len=27
+1795980151.208236: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208236: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.208237: nl80211: Authenticate (ifindex=13)
+1795980151.208237:   * bssid=02:00:00:4b:e6:a1
+1795980151.208237:   * freq=2437
+1795980151.208237:   * SSID=mld_ap_owe_two_link
+1795980151.208238:   * IEs - hexdump(len=0): [NULL]
+1795980151.208238:   * Auth Type 0
+1795980151.208238:   * MLD: link_id=1, MLD addr=02:00:00:00:07:00
+1795980151.208238: nl80211: Authentication request sent successfully
+1795980151.208240: NAN: Suspend USD for 300 ms (passed=500 ms)
+1795980151.208240: NAN: diff_ms=300 ms
+1795980151.208240: nl80211: Event message available
+1795980151.208241: nl80211: Drv Event 19 (NL80211_CMD_NEW_STATION) received for wlan8
+1795980151.208241: nl80211: New station 02:00:00:00:07:00
+1795980151.208264: nl80211: Event message available
+1795980151.208264: nl80211: Drv Event 20 (NL80211_CMD_DEL_STATION) received for wlan8
+1795980151.208265: nl80211: Delete station 02:00:00:00:07:00
+1795980151.208266: nl80211: Event message available
+1795980151.208267: nl80211: Drv Event 37 (NL80211_CMD_AUTHENTICATE) received for wlan8
+1795980151.208267: nl80211: MLME event 37; timeout with 02:00:00:00:07:00
+1795980151.208267: wlan8: Event AUTH_TIMED_OUT (13) received
+1795980151.208267: wlan8: SME: Authentication timed out
+1795980151.208268: wlan8: Radio work 'sme-connect'@0x550000568e20 done in 0.000049 seconds
+1795980151.208268: wlan8: radio_work_free('sme-connect'@0x550000568e20): num_active_works --> 0
+1795980151.208269: wlan8: Added BSSID 02:00:00:4b:e6:a1 into ignore list, ignoring for 10 seconds
+1795980151.208269: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=14400 send_len=71
+1795980151.208269: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208270: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=12480 send_len=71
+1795980151.208270: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208270: wlan8: Scan results matching the currently selected network
+1795980151.208271: wlan8: Selecting BSS from priority group 0
+1795980151.208271: wlan8: 0: 02:00:00:4b:e6:a1 ssid='mld_ap_owe_two_link' wpa_ie_len=0 rsn_ie_len=20 caps=0x411 level=-50 freq=2437 
+1795980151.208272: wlan8:    skip - BSSID ignored (count=1 limit=0)
+1795980151.208272: wlan8: No suitable network found
+1795980151.208273: wlan8: Setting scan request: 5.000000 sec
+1795980151.208273: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=15360 send_len=29
+1795980151.208273: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208274: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=13440 send_len=29
+1795980151.208274: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208274: wlan8: Consecutive connection failures: 2 --> request scan in 500 ms
+1795980151.208275: wlan8: Rescheduling scan request: 0.500000 sec
+1795980151.208275: nl80211: Data frame filter flags=0x0
+1795980151.208275: wlan8: State: AUTHENTICATING -> DISCONNECTED
+1795980151.208276: nl80211: Set wlan8 operstate 0->0 (DORMANT)
+1795980151.208276: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980151.208276: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.208277: wlan8: Failed to get MLO link info
+1795980151.208277: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=16320 send_len=27
+1795980151.208277: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.208277: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=14400 send_len=27
+1795980151.208278: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.208278: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.208278: P2P: Add operating class 81
+1795980151.208278: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.208279: P2P: Update channel list
+1795980151.208279: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.208279: P2P: cli_channels:
+1795980151.208279: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.208280: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.208280: EAPOL: External notification - portEnabled=0
+1795980151.208280: EAPOL: External notification - portValid=0
+1795980151.208281: EAPOL: External notification - EAP success=0
+1795980151.708776: wlan8: State: DISCONNECTED -> SCANNING
+1795980151.708776: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.708776: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.708776: P2P: Add operating class 81
+1795980151.708777: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.708777: P2P: Update channel list
+1795980151.708777: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.708778: P2P: cli_channels:
+1795980151.708778: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.708778: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.708779: OWE: Look for transition mode AP. ssid=mld_ap_owe_two_link
+1795980151.708779: wlan8: Starting AP scan for wildcard SSID
+1795980151.708779: WPS: Building WPS IE for Probe Request
+1795980151.708779: WPS:  * Version (hardcoded 0x10)
+1795980151.708780: WPS:  * Request Type
+1795980151.708780: WPS:  * Config Methods (3148)
+1795980151.708780: WPS:  * UUID-E
+1795980151.708780: WPS:  * Primary Device Type
+1795980151.708781: WPS:  * RF Bands (3)
+1795980151.708781: WPS:  * Association State
+1795980151.708781: WPS:  * Configuration Error (0)
+1795980151.708781: WPS:  * Device Password ID (0)
+1795980151.708782: WPS:  * Manufacturer
+1795980151.708782: WPS:  * Model Name
+1795980151.708782: WPS:  * Model Number
+1795980151.708782: WPS:  * Device Name
+1795980151.708783: WPS:  * Version2 (0x20)
+1795980151.708783: P2P: * P2P IE header
+1795980151.708783: P2P: * Capability dev=25 group=00
+1795980151.708783: P2P: * Listen Channel: Regulatory Class 81 Channel 1
+1795980151.708784: wlan8: Add radio work 'scan'@0x550000568e20
+1795980151.708784: wlan8: First radio work item in the queue - schedule start immediately
+1795980151.708786: wlan8: Starting radio work 'scan'@0x550000568e20 after 0.000002 second wait
+1795980151.708786: wlan8: nl80211: scan request
+1795980151.708787: nl80211: Scan SSID 
+1795980151.708787: nl80211: Scan co-located APs on 6 GHz
+1795980151.708787: nl80211: Scan extra IEs - hexdump(len=150): 7f 0b 04 00 4a 02 01 40 40 c0 01 01 20 dd 69 00 50 f2 04 10 4a 00 01 10 10 3a 00 01 00 10 08 00 02 31 48 10 47 00 10 75 a9 ac 25 80 84 59 95 9e 1a dd 9a 73 95 af 8f 10 54 00 08 00 00 00 00 00 00 00 00 10 3c 00 01 03 10 02 00 02 00 00 10 09 00 02 00 00 10 12 00 02 00 00 10 21 00 01 20 10 23 00 01 20 10 24 00 01 20 10 11 00 01 20 10 49 00 06 00 37 2a 00 01 20 dd 11 50 6f 9a 09 02 02 00 25 00 06 05 00 58 58 04 51 01 72 00 dd 07 50 6f 9a 16 03 01 03
+1795980151.708787: nl80211: Scan frequency 2412 MHz
+1795980151.708788: nl80211: Scan frequency 2437 MHz
+1795980151.708788: Scan requested (ret=0) - scan timeout 30 seconds
+1795980151.708790: nl80211: Event message available
+1795980151.708790: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan8
+1795980151.708791: wlan8: nl80211: Scan trigger
+1795980151.708791: wlan8: Event SCAN_STARTED (47) received
+1795980151.708791: wlan8: Own scan request started a scan in 0.000003 seconds
+1795980151.708792: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=17280 send_len=24
+1795980151.708792: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.708792: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=15360 send_len=24
+1795980151.708792: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.788208: RTM_NEWLINK: ifi_index=13 ifname=wlan8 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+1795980151.788209: nl80211: Event message available
+1795980151.788209: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan8
+1795980151.788209: wlan8: nl80211: New scan results available
+1795980151.788209: nl80211: Scan probed for SSID ''
+1795980151.788210: nl80211: Scan included frequencies: 2412 2437
+1795980151.788210: wlan8: Event SCAN_RESULTS (3) received
+1795980151.788210: wlan8: Scan completed in 0.079419 seconds
+1795980151.788211: nl80211: Received scan results (0 BSSes)
+1795980151.788211: wlan8: BSS: Start scan result update 9
+1795980151.788212: BSS: last_scan_res_used=0/32
+1795980151.788212: wlan8: New scan results available (own=1 ext=0)
+1795980151.788212: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=18240 send_len=24
+1795980151.788213: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.788213: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=16320 send_len=24
+1795980151.788213: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.788214: wlan8: Radio work 'scan'@0x550000568e20 done in 0.079427 seconds
+1795980151.788214: wlan8: radio_work_free('scan'@0x550000568e20): num_active_works --> 0
+1795980151.788214: wlan8: No suitable network found
+1795980151.788214: wlan8: Setting scan request: 5.000000 sec
+1795980151.788215: CTRL-DEBUG: ctrl_sock-sendmsg: sock=4 sndbuf=212992 outq=19200 send_len=29
+1795980151.788215: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-21\x00
+1795980151.788215: CTRL-DEBUG: ctrl_sock-sendmsg: sock=14 sndbuf=212992 outq=17280 send_len=29
+1795980151.788216: CTRL_IFACE monitor sent successfully to /tmp/wpa_ctrl_459-23\x00
+1795980151.999362: EAPOL: EAP Session-Id not available
+1795980151.999362: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=18240 send_len=124
+1795980151.999367: EAPOL: EAP Session-Id not available
+1795980151.999367: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=18240 send_len=124
+1795980151.999425: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980151.999425: wlan8: Control interface command 'DATA_TEST_CONFIG 1'
+1795980151.999426: wlan8: test data: Enabled
+1795980151.999426: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980151.999431: Control interface recv command from: /tmp/wpa_ctrl_459-22\x00
+1795980151.999431: wlan8: Control interface command 'DATA_TEST_CONFIG 0'
+1795980151.999432: wlan8: test data: Disabled
+1795980151.999432: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980151.999440: RTM_NEWLINK: ifi_index=13 ifname=wlan8 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1002 ()
+1795980151.999441: nl80211: Interface down (/wlan8)
+1795980151.999441: wlan8: Event INTERFACE_DISABLED (26) received
+1795980151.999442: wlan8: Interface was disabled
+1795980151.999510: nl80211: Data frame filter flags=0x0
+1795980151.999511: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980151.999513: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980151.999514: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_gratuitous_arp: No such file or directory
+1795980151.999515: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unsolicited_na: No such file or directory
+1795980151.999515: wlan8: State: SCANNING -> DISCONNECTED
+1795980151.999516: nl80211: Set wlan8 operstate 0->0 (DORMANT)
+1795980151.999516: netlink: Operstate: ifindex=13 linkmode=-1 (no change), operstate=5 (IF_OPER_DORMANT)
+1795980151.999516: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.999516: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.999517: P2P: Add operating class 81
+1795980151.999517: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.999517: P2P: Update channel list
+1795980151.999517: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.999518: P2P: cli_channels:
+1795980151.999518: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.999518: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.999519: EAPOL: External notification - portEnabled=0
+1795980151.999519: EAPOL: External notification - portValid=0
+1795980151.999520: wlan8: State: DISCONNECTED -> INTERFACE_DISABLED
+1795980151.999520: wlan8: Determining shared radio frequencies (max len 1)
+1795980151.999520: wlan8: Shared frequencies (len=0): completed iteration
+1795980151.999521: P2P: Add operating class 81
+1795980151.999521: P2P: Channels - hexdump(len=11): 01 02 03 04 05 06 07 08 09 0a 0b
+1795980151.999521: P2P: Update channel list
+1795980151.999521: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11
+1795980151.999522: P2P: cli_channels:
+1795980151.999522: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.999522: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.999524: nl80211: Interface wlan8 does not exist - ignore RTM_NEWLINK
+1795980151.999524: RTM_DELLINK: ifi_index=13 ifname=wlan8 operstate=2 linkmode=1 ifi_family=0 ifi_flags=0x1002 ()
+1795980151.999524: RTM_DELLINK: Interface 'wlan8' removed - mark if_removed=1
+1795980151.999524: wlan8: Event INTERFACE_STATUS (5) received
+1795980151.999525: wlan8: Configured interface was removed
+1795980151.999525: nl80211: Data frame filter flags=0x0
+1795980151.999526: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980151.999527: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980151.999528: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_gratuitous_arp: No such file or directory
+1795980151.999530: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unsolicited_na: No such file or directory
+1795980151.999530: wlan8: State: INTERFACE_DISABLED -> INTERFACE_DISABLED
+1795980151.999530: NAN: state change notif: n_active=0, p2p_in_progress=0
+1795980151.999531: NAN: Configuring NAN DE: n=(0, 0), suspend=0, cycle=0
+1795980151.999532: nl80211: Event message available
+1795980151.999532: nl80211: Drv Event 8 (NL80211_CMD_DEL_INTERFACE) received for wlan8
+1795980151.999534: l2_packet_receive - recvfrom: Network is down
+1795980151.999651: nl80211: Event message available
+1795980151.999746: nl80211: Ignored event 4 (NL80211_CMD_DEL_WIPHY) for foreign interface (ifindex -1 wdev 0x0 wiphy 8)
+1795980151.999748: RTM_DELLINK: ifi_index=12 ifname=wlan7 operstate=2 linkmode=0 ifi_family=0 ifi_flags=0x1002 ()
+1795980151.999748: RTM_DELLINK: Interface 'wlan7' removed
+1795980151.999749: nl80211: Event message available
+1795980151.999749: nl80211: Ignored event 8 (NL80211_CMD_DEL_INTERFACE) for foreign interface (ifindex 12 wdev 0x0 wiphy -1)
+1795980151.999878: nl80211: Event message available
+1795980151.999879: nl80211: Ignored event 4 (NL80211_CMD_DEL_WIPHY) for foreign interface (ifindex -1 wdev 0x0 wiphy 7)
+1795980151.999939: CTRL_IFACE monitor detached /tmp/wpa_ctrl_459-23\x00
+1795980151.999939: CTRL-DEBUG: ctrl_sock-sendto: sock=14 sndbuf=212992 outq=0 send_len=3
+1795980151.999942: CTRL_IFACE monitor detached /tmp/wpa_ctrl_459-21\x00
+1795980151.999943: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=3
+1795980152.000140: RX global ctrl_iface - hexdump_ascii(len=10):
+     49 4e 54 45 52 46 41 43 45 53                     INTERFACES      
+1795980152.000140: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=6
+1795980152.000144: RX global ctrl_iface - hexdump_ascii(len=22):
+     49 4e 54 45 52 46 41 43 45 5f 52 45 4d 4f 56 45   INTERFACE_REMOVE
+     20 77 6c 61 6e 38                                  wlan8          
+1795980152.000144: CTRL_IFACE GLOBAL INTERFACE_REMOVE 'wlan8'
+1795980152.000144: wlan8: Removing interface wlan8
+1795980152.000144: nl80211: Getting wowlan status
+1795980152.000145: nl80211: Getting wowlan status failed
+1795980152.000145: wlan8: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=00:00:00:00:00:00 reason=3 (DEAUTH_LEAVING) state=INTERFACE_DISABLED valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1795980152.000145: TDLS: Tear down peers
+1795980152.000145: nl80211: Data frame filter flags=0x0
+1795980152.000147: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000148: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000149: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_gratuitous_arp: No such file or directory
+1795980152.000150: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unsolicited_na: No such file or directory
+1795980152.000151: QM: Clear all active DSCP policies
+1795980152.000151: wlan8: CTRL-EVENT-DSCP-POLICY clear_all
+1795980152.000151: RSN: Flush PMKSA cache entry for 02:00:00:00:07:00
+1795980152.000151: wlan8: PMKSA-CACHE-REMOVED 02:00:00:00:07:00 0
+1795980152.000152: nl80211: Delete PMKID for 02:00:00:00:07:00
+1795980152.000152: nl80211: NL80211_CMD_DEL_PMKSA failed: -19 (No such device)
+1795980152.000152: wlan8: RSN: PMKSA cache entry free_cb: 02:00:00:00:07:00 reason=0
+1795980152.000152: wlan8: RSN: removed current PMKSA entry
+1795980152.000153: RSN: Clear current PMKSA entry selection
+1795980152.000153: wlan8: Request to deauthenticate - bssid=00:00:00:00:00:00 pending_bssid=00:00:00:00:00:00 reason=1 (UNSPECIFIED) state=INTERFACE_DISABLED valid_links=0x0 ap_mld_addr=00:00:00:00:00:00
+1795980152.000153: TDLS: Tear down peers
+1795980152.000153: nl80211: Data frame filter flags=0x0
+1795980152.000155: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000156: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000157: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_gratuitous_arp: No such file or directory
+1795980152.000159: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unsolicited_na: No such file or directory
+1795980152.000159: QM: Clear all active DSCP policies
+1795980152.000159: wlan8: CTRL-EVENT-DSCP-POLICY clear_all
+1795980152.000160: wlan8: Ignore new scan request for 5.000000 sec since an earlier request is scheduled to trigger sooner
+1795980152.000160: PTKSA: Deinit. n_ptksa=0
+1795980152.000160: wlan8: WPA: Clear old PMK and PTK
+1795980152.000160: wlan8: Removed BSSID 02:00:00:4b:e6:a1 from ignore list (clear)
+1795980152.000161: wlan8: Removed BSSID 02:00:00:00:07:00 from ignore list (clear)
+1795980152.000161: wlan8: BSS: Remove id 1 BSSID 02:00:00:4b:e6:a1 SSID 'mld_ap_owe_two_link' due to wpa_bss_flush
+1795980152.000161: wlan8: Cancelling scan request
+1795980152.000161: wlan8: Cancelling authentication timeout
+1795980152.000162: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1795980152.000162: nl80211: Data frame filter flags=0x0
+1795980152.000163: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000164: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unicast_in_l2_multicast: No such file or directory
+1795980152.000166: nl80211: Failed to open /proc/sys/net/ipv4/conf/wlan8/drop_gratuitous_arp: No such file or directory
+1795980152.000167: nl80211: Failed to open /proc/sys/net/ipv6/conf/wlan8/drop_unsolicited_na: No such file or directory
+1795980152.000167: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1795980152.000167: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1795980152.000167: QM: Clear all active DSCP policies
+1795980152.000168: wlan8: CTRL-EVENT-DSCP-POLICY clear_all
+1795980152.000168: wlan8: P2P: Disable P2P since removing the management interface is being removed
+1795980152.000168: P2P: All ASP advertisements flushed
+1795980152.000168: P2P: Disabling Extended Listen Timing
+1795980152.000169: P2P: Stopping find
+1795980152.000169: P2P: Clear timeout (state=IDLE)
+1795980152.000169: P2P: State IDLE -> IDLE
+1795980152.000170: P2P: p2p_stop_listen_for_freq(freq=0) pending_listen_freq=0 in_listen=0 drv_in_listen=0
+1795980152.000170: P2P: All ASP advertisements flushed
+1795980152.000170: Remove interface wlan8 from radio phy8
+1795980152.000170: Remove radio phy8
+1795980152.000171: nl80211: deinit ifname=wlan8 disabled_11b_rates=0
+1795980152.000171: netlink: Operstate: ifindex=13 linkmode=0 (kernel-control), operstate=6 (IF_OPER_UP)
+1795980152.000172: Could not read interface wlan8 flags: No such device
+1795980152.000172: nl80211: Set mode ifindex 13 iftype 2 (STATION)
+1795980152.000173: nl80211: Failed to set interface 13 to mode 2: -19 (No such device)
+1795980152.000173: nl80211: Unsubscribe mgmt frames handle 0x8888dd8888c64cb9 (deinit)
+1795980152.000174: Control interface directory not empty - leaving it behind
+1795980152.000174: CTRL-DEBUG: global_ctrl_sock-sendto: sock=4 sndbuf=212992 outq=0 send_len=3
+1795980152.000231: RX global ctrl_iface - hexdump_ascii(len=5):
+     52 45 4c 4f 47                                    RELOG           

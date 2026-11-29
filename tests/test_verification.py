@@ -50,8 +50,18 @@ def test_contrast_sides_list_the_verification_runs():
 def test_anchor_runs_come_from_the_evidence_folders_only():
     # 1793948173 is a git-ignored trial of F02's test in runs/hwsim-logs/: never evidence.
     f02 = next(r for r in v.rows() if r["id"] == "F02")
-    assert f02["runs"] == "3 runs: 1793897820; 1793897968; 1793898029"
+    assert f02["runs"] == ("6 runs: 1793897820; 1793897968; 1793898029; "
+                           "1795980065; 1795980078; 1795980087")
     assert "1793948173" not in f02["runs"]
+
+
+def test_every_anchor_has_three_frozen_runs():
+    # The #116 reruns (runs/anchors/, 2026-11-29): the first three runs of each family ran
+    # with docker/ modified, so only the reruns count as frozen.
+    for row in v.rows():
+        if row["kind"] == "anchor":
+            assert int(row["frozen_runs"]) >= v.REQUIRED_RUNS, row["id"]
+            assert row["status"] == "VERIFIED", row["id"]
 
 
 def test_a_run_with_an_unknown_harness_is_never_on_the_frozen_versions():

@@ -171,7 +171,7 @@ def test_validate_candidate_supported_names_the_test_to_run():
                         "actions": [{"action": "associate"}]})
     assert (result["p2"]["status"], result["p2"]["test"]) == (
         "SUPPORTED", "eht_mld_gtk_rekey_client_bp")
-    assert len(result["p2"]["run_ids"]) == 3
+    assert len(result["p2"]["run_ids"]) >= 3  # its anchor runs (6 since the #116 reruns)
 
 
 def test_validate_candidate_malformed_is_a_result_not_a_tool_error():
