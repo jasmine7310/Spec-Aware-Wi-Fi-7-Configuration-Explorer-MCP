@@ -61,4 +61,4 @@ family's runs above.
 | F09 | `eht_mld_gtk_rekey_client_bp` | `1795980121`, `1795980130`, `1795980138` |
 | F06 | `eht_mld_link_removal_client_bp` | `1795980147`, `1795980155`, `1795980164` |
 
-`anchor_coverage.csv` still lists each family's original three runs.
+`anchor_coverage.csv` lists all six runs per family; `final_verification.csv` shows which three are on the frozen versions.

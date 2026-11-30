@@ -19,8 +19,8 @@ verify it. Every column is generated:
   both sides, and the reduction is ``MINIMIZED``), ``RERUN`` (fewer frozen passing runs than
   that: run it on the frozen versions) or ``FAILED`` (a listed run didn't pass, or the
   reduction isn't ``MINIMIZED``);
-- ``reference``: what "frozen" means here: ``freeze.json`` once #114 commits it, else the
-  repo's current pins and harness.
+- ``reference``: what "frozen" means here: ``freeze.json`` (#114's ``checkpoint3-freeze``)
+  when it's committed, else the repo's current pins and harness.
 
 Independence: a run counts once, by its run ID, and only with a committed run folder. A
 cache hit never makes a new folder, and ``minimize.verify`` refuses cache hits, so each

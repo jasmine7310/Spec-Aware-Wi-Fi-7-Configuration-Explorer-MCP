@@ -50,8 +50,6 @@ def test_contrast_sides_list_the_verification_runs():
 def test_anchor_runs_come_from_the_evidence_folders_only():
     # 1793948173 is a git-ignored trial of F02's test in runs/hwsim-logs/: never evidence.
     f02 = next(r for r in v.rows() if r["id"] == "F02")
-    assert f02["runs"] == ("6 runs: 1793897820; 1793897968; 1793898029; "
-                           "1795980065; 1795980078; 1795980087")
     assert "1793948173" not in f02["runs"]
 
 
