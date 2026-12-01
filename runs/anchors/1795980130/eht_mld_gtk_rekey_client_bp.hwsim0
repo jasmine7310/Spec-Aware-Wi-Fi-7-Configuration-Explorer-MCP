@@ -1,0 +1,483 @@
+1795980131.410964: Writing PCAPNG dump to '/tmp/logs/hwsim0.pcapng'
+1795980131.415238: Discovered new BSS - 02:00:00:de:72:f9
+1795980131.415238: DEAUTH 02:00:00:de:72:f9 -> ff:ff:ff:ff:ff:ff (reason=2) (valid=1)
+1795980131.415385: Discovered new BSS - 02:00:00:47:d5:dc
+1795980131.415385: DEAUTH 02:00:00:47:d5:dc -> ff:ff:ff:ff:ff:ff (reason=2) (valid=1)
+1795980131.415560: Store SSID 'mld_ap_sae_two_link' for BSSID 02:00:00:de:72:f9
+1795980131.415560: BSS 02:00:00:de:72:f9 - RSN IE stored
+1795980131.415561: RSN IE - hexdump(len=34): 30 20 01 00 00 0f ac 04 01 00 00 0f ac 04 04 00 00 0f ac 02 00 0f ac 06 00 0f ac 08 00 0f ac 18 8c 00
+1795980131.415561: Learned AP MLD MAC Address from Beacon/Probe Response frame: 02:00:00:00:07:00 (BSSID 02:00:00:de:72:f9)
+1795980131.415561: Learned AP MLD Link ID 0 for this affiliated link
+1795980131.415561: BSS 02:00:00:de:72:f9 proto=WPA2 pairwise=CCMP group=CCMP mgmt_group_cipher=BIP key_mgmt=PSK PSK-SHA256 rsn_capab=MFPC 
+1795980131.432631: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1
+1795980131.432632: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.432632: Store SSID 'mld_ap_sae_two_link' for BSSID 02:00:00:47:d5:dc
+1795980131.432632: BSS 02:00:00:47:d5:dc - RSN IE stored
+1795980131.432633: RSN IE - hexdump(len=34): 30 20 01 00 00 0f ac 04 01 00 00 0f ac 04 04 00 00 0f ac 02 00 0f ac 06 00 0f ac 08 00 0f ac 18 8c 00
+1795980131.432633: Learned AP MLD MAC Address from Beacon/Probe Response frame: 02:00:00:00:07:00 (BSSID 02:00:00:47:d5:dc)
+1795980131.432633: Learned AP MLD Link ID 1 for this affiliated link
+1795980131.432633: BSS 02:00:00:47:d5:dc proto=WPA2 pairwise=CCMP group=CCMP mgmt_group_cipher=BIP key_mgmt=PSK PSK-SHA256 rsn_capab=MFPC 
+1795980131.432634: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1
+1795980131.432634: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980131.488745: Discovered new STA 16:ba:59:4a:f2:10 in BSS 02:00:00:de:72:f9 (MLD 02:00:00:00:07:00)
+1795980131.488745: AUTH 16:ba:59:4a:f2:10 -> 02:00:00:de:72:f9 (alg=3 trans=1 status=126)
+1795980131.488745: SAE Commit using group 19
+1795980131.488746: AUTH 02:00:00:de:72:f9 -> 16:ba:59:4a:f2:10 (alg=3 trans=1 status=126)
+1795980131.488746: SAE Commit using group 19
+1795980131.488796: AUTH 16:ba:59:4a:f2:10 -> 02:00:00:de:72:f9 (alg=3 trans=2 status=0)
+1795980131.488796: AUTH 02:00:00:de:72:f9 -> 16:ba:59:4a:f2:10 (alg=3 trans=2 status=0)
+1795980131.488797: STA 16:ba:59:4a:f2:10 moved to State 2 with 02:00:00:de:72:f9
+1795980131.498631: ASSOCREQ 16:ba:59:4a:f2:10 -> 02:00:00:de:72:f9 (capab=0x430 listen_int=5)
+1795980131.498631: RSN IE - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 18 cc 00 00 00 00 0f ac 06
+1795980131.498631: STA 16:ba:59:4a:f2:10 proto=WPA2 pairwise=CCMP key_mgmt=SAE-EXT-KEY rsn_capab=MFPR MFPC 
+1795980131.498631: STA MLD Address: 02:00:00:00:08:00
+1795980131.498632: Learned Link ID 0 MAC address 16:ba:59:4a:f2:10 from Association Request (assoc link)
+1795980131.498632: Multi-Link Control: Type=0 Reserved=0 Presence Bitmap=0x10
+1795980131.498632: MLD MAC Address: 02:00:00:00:08:00
+1795980131.498632: MLD Capabilities and Operations: 0x0 (Max_Simultaneous_Links=0 SRS=0 T2L=0x0 Freq_Sep_STR=0x0 AAR=0 Reserved=0x0)
+1795980131.498633: Per-STA Profile: len=98 Link_ID=1 Complete=1 Reserved=0x0
+1795980131.498633: STA MAC Address: 46:94:28:f8:73:39
+1795980131.498633: Learned Link ID 1 MAC address 46:94:28:f8:73:39 from Association Request
+1795980131.498633: STA Profile - hexdump(len=89): 30 04 01 08 02 04 0b 16 0c 12 18 24 32 04 30 48 60 6c 2d 1a fe 13 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 11 6c 07 00 7c 00 00 fe ff ff 0f 01 00 88 88 88 00 00
+1795980131.498634: MLO association - AP MLD: 02:00:00:00:07:00  STA MLD: 02:00:00:00:08:00
+1795980131.498634:   Link 0 - AP: 02:00:00:de:72:f9  STA: 16:ba:59:4a:f2:10
+1795980131.498634:   Link 1 - AP: 02:00:00:47:d5:dc  STA: 46:94:28:f8:73:39
+1795980131.498662: ASSOCRESP 02:00:00:de:72:f9 -> 16:ba:59:4a:f2:10 (capab=0x411 status=0 aid=1)
+1795980131.498662: Multi-Link Control: Type=0 Reserved=0 Presence Bitmap=0x1b
+1795980131.498662: MLD MAC Address: 02:00:00:00:07:00
+1795980131.498662: Link ID Info: 0x0
+1795980131.498663: BSS Parameters Change Count: 1
+1795980131.498663: EML Capabilities: 0x81 (EMLSR=1 EMLSR_Padding_Delay=0 EMLSR_Transition_Delay=0 EMLMR=1 Transition_Timeout=0 Reserved=0)
+1795980131.498663: MLD Capabilities and Operations: 0x2001 (Max_Simultaneous_Links=1 SRS=0 T2L=0x0 Freq_Sep_STR=0x0 AAR=0 Reserved=0x1)
+1795980131.498663: Per-STA Profile: len=193 Link_ID=1 Complete=1 Reserved=0x0
+1795980131.498664: STA MAC Address: 02:00:00:47:d5:dc
+1795980131.498664: Beacon Interval: 100
+1795980131.498664: TSF Offset: 0x0
+1795980131.498664: DTIM Info: 0x200
+1795980131.498665: BSS Parameters Change Count: 1
+1795980131.498665: STA Profile - hexdump(len=171): 11 04 00 00 01 08 82 84 8b 96 0c 12 18 24 32 04 30 48 60 6c 2d 1a 0c 00 1b ff ff 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 3d 16 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 16 23 01 78 c8 1a 40 00 02 bf ce 00 00 00 00 00 00 00 00 fa ff fa ff ff 07 24 f0 3f 00 88 fc ff ff 11 6c 07 00 1c 00 00 fe ff ff 7f 01 00 88 88 88 00 00 ff 06 6a 40 11 00 00 00 7f 0b 04 00 00 02 00 00 00 c0 01 40 10 dd 18 00 50 f2 02 01 01 01 00 03 a4 00 00 27 a4 00 00 42 43 5e 00 62 32 2f 00
+1795980131.498665: STA 16:ba:59:4a:f2:10 moved to State 3 with 02:00:00:de:72:f9
+1795980131.498665: FT: RSNXE - hexdump(len=1): 20
+1795980131.498756: RX EAPOL: 02:00:00:00:07:00 -> 16:ba:59:4a:f2:10 ver=2 type=3 len=129 #0
+1795980131.498756: EAPOL-Key ver=0 P idx=0 ACK datalen=34
+1795980131.498756: EAPOL-Key 1/4 02:00:00:00:07:00 -> 16:ba:59:4a:f2:10 (BSSID 02:00:00:de:72:f9)
+1795980131.498757: WPA: PMKID in EAPOL-Key - hexdump(len=22): dd 14 00 0f ac 04 31 81 c1 62 03 ad 58 e2 d5 f4 02 73 5a b3 00 e0
+1795980131.498757: WPA: MAC Address in EAPOL-Key: 02:00:00:00:07:00
+1795980131.498823: RX EAPOL: 16:ba:59:4a:f2:10 -> 02:00:00:00:07:00 ver=1 type=3 len=151 #0
+1795980131.498823: EAPOL-Key ver=0 P idx=0 MIC datalen=56
+1795980131.498823: EAPOL-Key 2/4 16:ba:59:4a:f2:10 -> 02:00:00:00:07:00 (BSSID 02:00:00:de:72:f9)
+1795980131.498824: WPA: RSN IE in EAPOL-Key - hexdump(len=28): 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 00 0f ac 18 cc 00 00 00 00 0f ac 06
+1795980131.498824: WPA: RSNXE in EAPOL-Key - hexdump(len=3): f4 01 20
+1795980131.498824: WPA: MAC Address in EAPOL-Key: 02:00:00:00:08:00
+1795980131.498824: RSN: Link ID 1 - MLO Link KDE in EAPOL-Key - hexdump(len=13): dd 0b 00 0f ac 13 01 46 94 28 f8 73 39
+1795980131.498825: Updated non-AP STA MLD MAC Address from EAPOL-Key 2/4: 02:00:00:00:08:00 --> 02:00:00:00:08:00
+1795980131.498825: Trying to derive PTK for 16:ba:59:4a:f2:10 (MLD 02:00:00:00:08:00) (ver 0)
+1795980131.498825: No matching PMK found to derive PTK
+1795980131.498825: No PTK known to process EAPOL-Key 2/4
+1795980131.498826: RX EAPOL: 02:00:00:00:07:00 -> 16:ba:59:4a:f2:10 ver=2 type=3 len=399 #0
+1795980131.498826: EAPOL-Key ver=0 P idx=0 Install ACK MIC Secure Encr datalen=304
+1795980131.498827: EAPOL-Key 3/4 02:00:00:00:07:00 -> 16:ba:59:4a:f2:10 (BSSID 02:00:00:de:72:f9)
+1795980131.498827: No PTK known to process EAPOL-Key 3/4
+1795980131.498906: RX EAPOL: 16:ba:59:4a:f2:10 -> 02:00:00:00:07:00 ver=1 type=3 len=107 #0
+1795980131.498906: EAPOL-Key ver=0 P idx=0 MIC Secure datalen=12
+1795980131.498906: EAPOL-Key 4/4 16:ba:59:4a:f2:10 -> 02:00:00:00:07:00 (BSSID 02:00:00:de:72:f9)
+1795980131.498907: No PTK known to process EAPOL-Key 4/4
+1795980131.535030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1
+1795980131.535031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.535031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1
+1795980131.535032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980131.637430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2
+1795980131.637431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.637431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2
+1795980131.637432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980131.739830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x3
+1795980131.739831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.739831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x3
+1795980131.739832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980131.842230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x4
+1795980131.842231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.842231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x4
+1795980131.842232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980131.944630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x5
+1795980131.944631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980131.944631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x5
+1795980131.944632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.047030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x6
+1795980132.047031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.047031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x6
+1795980132.047032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.149430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x7
+1795980132.149431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.149431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x7
+1795980132.149432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.251830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x8
+1795980132.251831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.251831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x8
+1795980132.251832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.354230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x9
+1795980132.354231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.354231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x9
+1795980132.354232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.456630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xa
+1795980132.456631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.456631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xa
+1795980132.456632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.559030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xb
+1795980132.559031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.559031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xb
+1795980132.559032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.661430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xc
+1795980132.661431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.661431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xc
+1795980132.661432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.763830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xd
+1795980132.763831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.763831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xd
+1795980132.763832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.866230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xe
+1795980132.866231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.866231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xe
+1795980132.866232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980132.968630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0xf
+1795980132.968631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980132.968631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0xf
+1795980132.968632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.071030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x10
+1795980133.071031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.071031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x10
+1795980133.071032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.173430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x11
+1795980133.173431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.173431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x11
+1795980133.173432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.275830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x12
+1795980133.275831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.275831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x12
+1795980133.275832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.378230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x13
+1795980133.378231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.378231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x13
+1795980133.378232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.480630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x14
+1795980133.480631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.480631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x14
+1795980133.480632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.583030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x15
+1795980133.583031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.583031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x15
+1795980133.583032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.685430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x16
+1795980133.685431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.685431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x16
+1795980133.685432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.787830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x17
+1795980133.787831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.787831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x17
+1795980133.787832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.890230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x18
+1795980133.890231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.890231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x18
+1795980133.890232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980133.992630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x19
+1795980133.992631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980133.992631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x19
+1795980133.992632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.095030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1a
+1795980134.095031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.095031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1a
+1795980134.095032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.197430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1b
+1795980134.197431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.197431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1b
+1795980134.197432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.299830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1c
+1795980134.299831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.299831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1c
+1795980134.299832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.402230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1d
+1795980134.402231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.402231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1d
+1795980134.402232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.504630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1e
+1795980134.504631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.504631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1e
+1795980134.504632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.607030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1f
+1795980134.607031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.607031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1f
+1795980134.607032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.709430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x20
+1795980134.709431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.709431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x20
+1795980134.709432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.811830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x21
+1795980134.811831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.811831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x21
+1795980134.811832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980134.914230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x22
+1795980134.914231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980134.914231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x22
+1795980134.914232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.016630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x23
+1795980135.016631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.016631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x23
+1795980135.016632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.119030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x24
+1795980135.119031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.119031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x24
+1795980135.119032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.221430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x25
+1795980135.221431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.221431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x25
+1795980135.221432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.323830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x26
+1795980135.323831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.323831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x26
+1795980135.323832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.426230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x27
+1795980135.426231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.426231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x27
+1795980135.426232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.528630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x28
+1795980135.528631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.528631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x28
+1795980135.528632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.631030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x29
+1795980135.631031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.631031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x29
+1795980135.631032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.733430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2a
+1795980135.733431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.733431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2a
+1795980135.733432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.835830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2b
+1795980135.835831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.835831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2b
+1795980135.835832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980135.938230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2c
+1795980135.938231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980135.938231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2c
+1795980135.938232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.040630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2d
+1795980136.040631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.040631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2d
+1795980136.040632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.143030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2e
+1795980136.143031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.143031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2e
+1795980136.143032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.245430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x2f
+1795980136.245431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.245431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x2f
+1795980136.245432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.347830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x30
+1795980136.347831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.347831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x30
+1795980136.347832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.450230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1
+1795980136.450231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.450231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1
+1795980136.450232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.552630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2
+1795980136.552631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.552631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2
+1795980136.552632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.655030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x3
+1795980136.655031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.655031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x3
+1795980136.655032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.757430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x4
+1795980136.757431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.757431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x4
+1795980136.757432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.859830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x5
+1795980136.859831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.859831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x5
+1795980136.859832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980136.962230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x6
+1795980136.962231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980136.962231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x6
+1795980136.962232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.064630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x7
+1795980137.064631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.064631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x7
+1795980137.064632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.167030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x8
+1795980137.167031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.167031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x8
+1795980137.167032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.269430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x9
+1795980137.269431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.269431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x9
+1795980137.269432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.371830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xa
+1795980137.371831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.371831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xa
+1795980137.371832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.474230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xb
+1795980137.474231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.474231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xb
+1795980137.474232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.576630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xc
+1795980137.576631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.576631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xc
+1795980137.576632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.679030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xd
+1795980137.679031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.679031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xd
+1795980137.679032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.781430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xe
+1795980137.781431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.781431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xe
+1795980137.781432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.883830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0xf
+1795980137.883831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.883831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0xf
+1795980137.883832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980137.986230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x10
+1795980137.986231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980137.986231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x10
+1795980137.986232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.088630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x11
+1795980138.088631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.088631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x11
+1795980138.088632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.191030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x12
+1795980138.191031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.191031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x12
+1795980138.191032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.293430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x13
+1795980138.293431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.293431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x13
+1795980138.293432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.395830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x14
+1795980138.395831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.395831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x14
+1795980138.395832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.498230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x15
+1795980138.498231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.498231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x15
+1795980138.498232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.600630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x16
+1795980138.600631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.600631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x16
+1795980138.600632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.703030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x17
+1795980138.703031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.703031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x17
+1795980138.703032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.805430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x18
+1795980138.805431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.805431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x18
+1795980138.805432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980138.907830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x19
+1795980138.907831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980138.907831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x19
+1795980138.907832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.010230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1a
+1795980139.010231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.010231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1a
+1795980139.010232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.112630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1b
+1795980139.112631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.112631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1b
+1795980139.112632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.215030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1c
+1795980139.215031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.215031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1c
+1795980139.215032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.317430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1d
+1795980139.317431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.317431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1d
+1795980139.317432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.419830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1e
+1795980139.419831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.419831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1e
+1795980139.419832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.522230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x1f
+1795980139.522231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.522231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x1f
+1795980139.522232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.624630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x20
+1795980139.624631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.624631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x20
+1795980139.624632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.727030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x21
+1795980139.727031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.727031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x21
+1795980139.727032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.829430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x22
+1795980139.829431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.829431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x22
+1795980139.829432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980139.931830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x23
+1795980139.931831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980139.931831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x23
+1795980139.931832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.034230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x24
+1795980140.034231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.034231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x24
+1795980140.034232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.136630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x25
+1795980140.136631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.136631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x25
+1795980140.136632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.239030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x26
+1795980140.239031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.239031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x26
+1795980140.239032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.341430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x27
+1795980140.341431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.341431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x27
+1795980140.341432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.443830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x28
+1795980140.443831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.443831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x28
+1795980140.443832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.546230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x29
+1795980140.546231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.546231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x29
+1795980140.546232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.648630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2a
+1795980140.648631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.648631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2a
+1795980140.648632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.751030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2b
+1795980140.751031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.751031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2b
+1795980140.751032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.853430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2c
+1795980140.853431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.853431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2c
+1795980140.853432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980140.955830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2d
+1795980140.955831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980140.955831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2d
+1795980140.955832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.058230: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2e
+1795980141.058231: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980141.058231: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2e
+1795980141.058232: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.160630: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x2f
+1795980141.160631: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980141.160631: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x2f
+1795980141.160632: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.263030: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x30
+1795980141.263031: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980141.263031: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x30
+1795980141.263032: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.365430: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 6 BIPN 0x31
+1795980141.365431: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980141.365431: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 6 BIPN 0x31
+1795980141.365432: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.467830: Beacon frame BSSID 02:00:00:de:72:f9 MME KeyID 7 BIPN 0x1
+1795980141.467831: No BIGTK known to validate BIP frame from 02:00:00:de:72:f9
+1795980141.467831: Beacon frame BSSID 02:00:00:47:d5:dc MME KeyID 7 BIPN 0x1
+1795980141.467832: No BIGTK known to validate BIP frame from 02:00:00:47:d5:dc
+1795980141.519495: DEAUTH 16:ba:59:4a:f2:10 -> 02:00:00:de:72:f9 (reason=22) (valid=0)
+1795980141.519496: Do not change STA 16:ba:59:4a:f2:10 State since Disassociation frame was not protected correctly
+1795980141.519496: DEAUTH from 16:ba:59:4a:f2:10 acknowledged by 02:00:00:de:72:f9
+1795980141.520708: Re-open log/capture files
+1795980141.520708: Writing PCAPNG dump to '/tmp/logs/hwsim0.pcapng'
+1795980141.520708: Disconnect control interface connection 7
+1795980141.520748: Re-open log/capture files
