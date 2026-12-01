@@ -336,7 +336,8 @@ RSNXEs" (from the rule audit), an experiment rather than a deliverable.
   **23 RULE, 1 UND, 17 NO_RULE, 16 OUT_OF_SCOPE, 0 TODO** (2026-11-24, after #112). Every
   RULE row's citation has been checked in the PDF by a person (the last, WFA §3.2 for
   `SEC.MLO_PASSWORD_NEEDS_WPA3`, by Michelle on 2026-11-17). #112's 17 new rows (no new
-  rule) still need a person's check.
+  rule) were checked in the PDFs by Jasmine on 2026-11-26. The 7 §35.3.5.2 / §35.3.6.x
+  rows from #75 (none a RULE) are still marked "not yet checked by a person".
 - **Anchor families** ([`anchor_coverage.csv`](../anchor_coverage.csv)): F02, F08, F09 and
   F06 all `PASS` (6 independent runs each of their own hostap test, identical signatures; 3 per family on the frozen versions since #116, `final_verification.csv`).
   Since #77, each row also lists the committed accepted campaign and contrast runs that
