@@ -41,7 +41,7 @@ are much slower across that boundary, and the MCP server needs the Linux `.venv`
 ```bash
 python3 -m venv .venv            # python3.11 -m venv .venv on Ubuntu 22.04
 .venv/bin/pip install -e ".[dev]"
-.venv/bin/pytest -q              # unit tests, a few minutes; nothing boots
+.venv/bin/pytest -q              # unit tests, ~8 min on an Intel Mac; nothing boots
 ```
 
 Every dependency is pinned in [`pyproject.toml`](pyproject.toml). Tests that need Docker or
@@ -58,7 +58,8 @@ hostap and a UML kernel at the commits pinned in
 [`baseline/README.md`](baseline/README.md), then runs one hostap test
 (`eht_mld_sae_two_links`) in a fresh guest. It should end with
 `smoke test: eht_mld_sae_two_links PASS`. The first build takes about 10 min on Windows/WSL2
-and up to ~45 min on an Intel Mac; later builds reuse Docker's cache.
+and about 15 min on an Intel Mac ([walk-through notes](docs/fresh-clone-walkthrough.md));
+later builds reuse Docker's cache.
 [`docker/README.md`](docker/README.md) has the details, the `docker run` settings UML
 needs and Windows troubleshooting.
 
@@ -132,7 +133,7 @@ remove it:
 rm -rf campaigns/readme-trial && git checkout -- pruning_counts.json
 ```
 
-**3. Replay a minimized contrast** (6 guests, about a minute).
+**3. Replay a minimized contrast** (6 guests, about 2 minutes).
 
 > List the contrasts, show me c1, then replay it.
 
