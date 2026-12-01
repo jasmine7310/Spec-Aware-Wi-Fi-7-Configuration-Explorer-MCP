@@ -5,7 +5,7 @@
 #   scripts/build-env.sh --fresh    # rebuild every step from scratch, ignoring the cache
 #
 # Run from anywhere inside the repo. On Windows, run it inside WSL Ubuntu.
-# The first build takes ~10 min (Windows/WSL2) to ~45 min (Intel Mac).
+# The first build takes ~10 min (Windows/WSL2) to ~15 min (Intel Mac).
 set -euo pipefail
 
 IMAGE="${IMAGE:-wifi7-env}"
